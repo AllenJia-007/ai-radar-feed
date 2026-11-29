@@ -2,8 +2,50 @@
   "schemaVersion": 1,
   "radarKey": "ai-work-system",
   "radarTitle": "AI 工作系统",
-  "updatedAt": "2026-11-23T00:14:27.914Z",
+  "updatedAt": "2026-11-29T23:35:28.321Z",
   "reports": [
+    {
+      "id": "ai-work-system:2026-11-30",
+      "radarKey": "ai-work-system",
+      "radarTitle": "AI 工作系统",
+      "reportDate": "2026-11-30",
+      "headline": "Google把Workspace的八类MCP服务器正式开放给外部Agent",
+      "conclusion": "",
+      "briefVersion": 2,
+      "currentStatus": null,
+      "items": [
+        {
+          "title": "Google把Workspace的八类MCP服务器正式开放给外部Agent",
+          "what": "Google于11月24日把Gmail、Drive、Docs、Sheets、Slides、Calendar、Chat和Tasks的远程模型上下文协议（MCP）服务器转为普遍可用，云端、网页或桌面Agent可以通过Google托管的统一工具入口读取邮件与文件、更新文档和表格、管理日历与任务、读取或发送聊天消息，不再由每个团队分别维护八套应用集成。敏感动作不是只在任务开头一次授权：服务器可在发送邮件、修改共享日历、更新或删除文件、访问共享数据前发起由服务器驱动的人工确认；调用方还必须使用单独标记为“AI Agent”的OAuth客户端，管理员审计日志记录Agent归属。由此可新委派的是跨Workspace应用的连续作业，例如从邮件和Drive材料形成文档、更新表格、安排会议并把结果发回Chat，同时把身份、权限和确认留在Workspace控制边界内。",
+          "why_it_matters": "这使MCP从第三方自行搭建的连接方式，变成办公套件厂商直接提供的正式接入层，领域Agent可以把工程重点从重复开发连接器转向任务编排、专业知识和结果验证。通用的集团级平台更适合统一管理Google Cloud项目、Agent专用OAuth、允许启用的MCP服务器、用量与计费、审计和默认确认策略；领域团队负责组合具体工具与Skill，定义业务数据范围、完成标准、独立校验和异常接管人。只有两层分开，统一入口才不会变成通用平台替各领域决定哪些邮件能发、哪些数据能改。",
+          "evidence": "Google称上述八类MCP服务器面向所有Workspace客户和开发者普遍可用，但账户可见性最多需要10天完成铺开。范围仍有缺口：Universal Search和Classroom仍处于开发者预览，Chat的成员管理与通知设置等部分工具也未正式开放；部分确认提示仅支持英文，用户目前不能自行查看或撤销已保存的工具授权，授权会在90天后过期。标准层每个项目、每个产品每日最多5,000次MCP请求，超出需要关联计费账户并申请Scaled层；官方尚未披露长流程成功率、失败恢复或客户生产规模，GA只证明接口与控制机制正式可用，不证明跨系统长任务已经稳定规模化运行。",
+          "supporting_details": "Google同时明确了Agent与普通应用的接入分界：Agent使用的OAuth客户端必须单独标记为AI Agent；从2027年2月1日起，Agent若继续直接调用Workspace REST API而不走MCP或官方CLI，即使选择更高用量层也会受标准层配额限制。这个设计把连接、身份、逐动作确认和用量控制放进统一运行边界，但业务流程的步骤、检查规则和失败后的人工处理仍需由领域团队提供。",
+          "impact": ""
+        }
+      ],
+      "recommendations": [],
+      "sources": [
+        {
+          "name": "Google Workspace Blog：Built for trust and control",
+          "date": "2026-11-24",
+          "url": "https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace",
+          "evidence_strength": "强"
+        },
+        {
+          "name": "Google Developers：配置Google Workspace MCP服务器",
+          "date": "2026-11-24",
+          "url": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+          "evidence_strength": "强"
+        },
+        {
+          "name": "Google Developers：Workspace API与MCP用量层级",
+          "date": "2026-11-24",
+          "url": "https://developers.google.com/workspace/guides/quota-usage-tiers",
+          "evidence_strength": "强"
+        }
+      ],
+      "updatedAt": "2026-11-29T23:35:28.321Z"
+    },
     {
       "id": "ai-work-system:2026-11-23",
       "radarKey": "ai-work-system",
