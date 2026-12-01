@@ -2,8 +2,44 @@
   "schemaVersion": 1,
   "radarKey": "finance-ai-cases",
   "radarTitle": "财经 AI 案例",
-  "updatedAt": "2026-12-01T00:28:29.576Z",
+  "updatedAt": "2026-12-01T23:51:15.061Z",
   "reports": [
+    {
+      "id": "finance-ai-cases:2026-12-02",
+      "radarKey": "finance-ai-cases",
+      "radarTitle": "财经 AI 案例",
+      "reportDate": "2026-12-02",
+      "headline": "Vulcan Materials让Agent准备滚动控制测试，内审人员复核并签署底稿",
+      "conclusion": "",
+      "briefVersion": 2,
+      "currentStatus": null,
+      "items": [
+        {
+          "title": "Vulcan Materials让Agent准备滚动控制测试，内审人员复核并签署底稿",
+          "what": "建筑材料企业Vulcan Materials已开始用Petual处理本年度萨班斯—奥克斯利法案（SOX）滚动控制测试。Petual的Agent读取审计证据和既有控制模板，准备每项测试、把结论逐条链接回证据，并按企业原有格式写成可复核工作底稿；内审团队继续检查证据与测试逻辑、判断例外和风险，并对底稿签字，整改责任也没有交给Agent。这属于任务委托/Agent型的早期生产：Agent承担从证据到测试底稿的一段完整准备工作，而不是只做摘要或问答。",
+          "why_it_matters": "案例把AI在审计中的位置推进到“先完成控制测试草稿，人工复核签字”，并以可重演、可追溯的证据链作为验收边界，说明判断密集型内审也可以委托一段完整作业。可迁移的前提是测试程序、证据来源和工作底稿模板相对稳定，并保留专业人员逐项复核；当前证据还不足以说明人工复核量已显著下降，或测试质量优于原有人工流程。",
+          "evidence": "Petual于12月1日发布的公司公告首次具名披露Vulcan Materials，客户内审负责人称公司正从本年度滚动测试开始，说明已进入实际作业，但仍是范围有限的初期部署。Petual称产品已被多家企业用于SOX、风险和运营审计，但没有披露Vulcan Materials覆盖的控制数量、样本范围、准确率、审计周期变化或外部审计师验收结果；风险评估、审计规划、整改和复测等更广范围仍属扩展方向，不能写成已完成全流程自动化。",
+          "supporting_details": "Petual公开强调，Agent须在模型升级和不同测试期间保持一致，并让审计人员能从结论回到原始证据重新执行测试；但公告未说明Vulcan Materials所用的具体控制类型、部署环境或异常升级机制。",
+          "impact": ""
+        }
+      ],
+      "recommendations": [],
+      "sources": [
+        {
+          "name": "Petual｜AI控制测试融资与Vulcan Materials客户披露（PR Newswire发布）",
+          "date": "2026-12-01",
+          "url": "https://www.prnewswire.com/news-releases/petual-raises-25m-series-a-led-by-iconiq-to-scale-automated-control-testing-for-internal-audit-302953591.html",
+          "evidence_strength": "强"
+        },
+        {
+          "name": "ICONIQ｜Rebuilding Audit for the AI Era: Our Partnership with Petual",
+          "date": "2026-12-01",
+          "url": "https://www.iconiq.com/growth/insights/rebuilding-audit-for-the-ai-era-our-partnership-with-petual",
+          "evidence_strength": "中"
+        }
+      ],
+      "updatedAt": "2026-12-01T23:51:15.061Z"
+    },
     {
       "id": "tax-digital-ai:2026-12-01",
       "radarKey": "finance-ai-cases",
