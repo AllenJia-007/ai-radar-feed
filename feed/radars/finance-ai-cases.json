@@ -2,8 +2,44 @@
   "schemaVersion": 1,
   "radarKey": "finance-ai-cases",
   "radarTitle": "财经 AI 案例",
-  "updatedAt": "2026-12-01T23:51:15.061Z",
+  "updatedAt": "2026-12-02T23:53:09.503Z",
   "reports": [
+    {
+      "id": "finance-ai-cases:2026-12-03",
+      "radarKey": "finance-ai-cases",
+      "radarTitle": "财经 AI 案例",
+      "reportDate": "2026-12-03",
+      "headline": "VodafoneThree把问数Agent投入生产测试，用人工SQL标记可验证答案",
+      "conclusion": "",
+      "briefVersion": 2,
+      "currentStatus": null,
+      "items": [
+        {
+          "title": "VodafoneThree把问数Agent投入生产测试，用人工SQL标记可验证答案",
+          "what": "VodafoneThree已将Ask VThree作为生产测试版本交给财务和部分商业团队使用。用户用自然语言提出经营问题，受限领域Agent从销售、营销和成本等数据取数，叠加财务团队维护的业务定义与计算口径，生成表格、图形和解释；命中“黄金问题”时返回由人工编写SQL校验的答案，未命中则明确标为未验证并提示可能错误。Agent负责取数、组织分析和呈现，财务规划与分析（FP&A）及商业人员保留结果解释、业务判断和行动责任，财务与商业团队同时维护上下文和正确口径；这是流程嵌入型辅助，而非自主经营决策。",
+          "why_it_matters": "该案例给出了问数Agent进入真实财经流程的一套可核查做法：不是只依靠自然语言界面或模型置信度，而是在回答时暴露验证状态，把可验证答案绑定到人工SQL，并把业务语义的所有权留在财务团队。它说明问数Agent的生产边界可以由“已验证回答直接用于探索、未验证回答必须人工判断”来划定，而不是把所有回答视为同等可信。",
+          "evidence": "ACCA于2026年12月2日发布的报告基于对VodafoneThree人工智能与数据科学负责人的访谈。当前阶段明确为生产测试，范围限于财务和部分商业团队；系统以85%的内部运行门槛持续监测，低于门槛即触发调查。负责跨领域路由的总控Agent仍在实施，主动推荐后续调查也属于下一版本；报告没有披露用户数、准确率样本、节省工时或独立前后对照，因此不能据此判断已规模化或已产生量化财务收益。",
+          "supporting_details": "验证问题集来自真实用户提问；变更在发布前重新测试，回答背后的决策、假设和支持依据被记录。团队还按用户角色调整回答详略，并持续监控调用成本。",
+          "impact": ""
+        }
+      ],
+      "recommendations": [],
+      "sources": [
+        {
+          "name": "ACCA《The agentic shift: Human–AI collaboration in finance》",
+          "date": "2026-12-02",
+          "url": "https://www.accaglobal.com/content/dam/gb/policy-and-insights/reports/2026/the-agentic-shift-report.pdf",
+          "evidence_strength": "强"
+        },
+        {
+          "name": "ACCA报告发布页",
+          "date": "2026-12-02",
+          "url": "https://www.accaglobal.com/policy-and-insights/reports/2026/agentic-shift.html",
+          "evidence_strength": "强"
+        }
+      ],
+      "updatedAt": "2026-12-02T23:53:09.503Z"
+    },
     {
       "id": "finance-ai-cases:2026-12-02",
       "radarKey": "finance-ai-cases",
