@@ -2,8 +2,78 @@
   "schemaVersion": 1,
   "radarKey": "frontier-regulation",
   "radarTitle": "前沿 AI 监管",
-  "updatedAt": "2026-11-26T00:46:46.382Z",
+  "updatedAt": "2026-12-03T00:33:48.771Z",
   "reports": [
+    {
+      "id": "frontier-regulation:2026-12-03",
+      "radarKey": "frontier-regulation",
+      "radarTitle": "前沿 AI 监管",
+      "reportDate": "2026-12-03",
+      "headline": "欧盟禁用特定生成式AI系统，英国提出超级智能禁令，Anthropic主动延迟训练",
+      "conclusion": "",
+      "briefVersion": 2,
+      "currentStatus": "欧盟：Regulation (EU) 2026/1744新增的两项禁止性规则及存量生成式AI系统的Article 50(2)机器可读标记期限已于2026年12月2日适用，属于可执法法律义务。英国：Artificial Superintelligence Bill（Bill 142, 2026-27）仅完成一读；2026年11月27日二读动议遭反对，未获二读通过，停训、查验、扣押和销毁权均未生效。Anthropic：至少六周的下一代前沿基础模型预训练延迟及14天递归改进等待期属于公司自愿承诺，不是法律义务。美国联邦：Ban Artificial Superintelligence Act的H.R.10538仍停留在众议院监督与政府改革委员会，S.5493仍停留在参议院商务、科学和运输委员会；截至本次核验均无正式审议、修订、表决或行政部门明确立场。",
+      "items": [
+        {
+          "title": "欧盟正式禁止两类生成式AI系统，并结束存量模型内容标记宽限期",
+          "what": "自12月2日起，Regulation (EU) 2026/1744对《欧盟人工智能法》Article 5新增的两项禁令正式适用：能够生成或操纵可识别自然人的非自愿私密或露骨性内容，以及生成或操纵儿童性虐待材料或相关表演的AI系统，不得在欧盟投放市场、投入使用或被使用。同日，2026年8月2日前已投放市场的生成式AI系统也结束Article 50(2)宽限期，提供方须让合成音频、图像、视频和文本带有有效、可靠、稳健、可互操作的机器可读标记并可被识别；违反禁止性规则最高可处3500万欧元或企业全球年营业额7%的罚款。",
+          "why_it_matters": "这不是一般透明度倡议，而是直接改变模型能否在欧盟供应和使用的实体禁令，并把旧模型也纳入输出标记义务。模型提供方、应用商店和企业采购方不能仅靠下游内容删除或使用条款处理风险：若系统本身以被禁止的生成能力为目的，需停止在欧盟投放、启用或使用；其他生成式系统则要验证输出标记链条是否覆盖存量版本。",
+          "evidence": "法律已生效并于12月2日起适用，由成员国主管机关和欧盟AI Office按权限执法。欧盟委员会同时就适用范围发布指导草案并征求意见至2027年1月8日，说明若干概念和责任边界仍可能细化，但征求意见不延后或暂停禁令本身；Article 50(2)也有源代码、纯机器到机器输出、辅助性标准编辑及特定封闭工业场景等范围限制，不能概括为所有模型输出一律加标。",
+          "supporting_details": "",
+          "impact": ""
+        },
+        {
+          "title": "英国《人工超级智能法案》提出停训、查验和销毁权，但二读遭反对",
+          "what": "英国下议院议员Alex Sobel于11月25日提交Artificial Superintelligence Bill（Bill 142, 2026-27），拟禁止开发、部署和运营可能压制英国政府、军队、情报机构或警察的“失控机器智能”（RMI），并将递归自我改进和自我保存能力列为首批“失控能力”。法案还拟把AI算力列为受监控的前置资源，要求开发者筛查训练数据与训练、微调和强化过程、开展对抗测试；国务大臣可实施突击检查、发出暂停通知和最长六个月的紧急指令，并在发现向RMI实质推进时扣押模型权重、训练数据及基础设施，调查后销毁相关材料。",
+          "why_it_matters": "与英国政府此前维持AISI自愿评测路线不同，该文本首次在正式议会法案中把能力阈值、训练过程控制、算力登记、强制查验、临时停训和材料销毁连成一套执法链。若未来获得通过，它会直接限制英国境内的前沿训练与内部部署，并把“模型帮助开发后继模型”从公司自愿安全框架变成潜在刑事和行政执法对象。",
+          "evidence": "这是Ten Minute Rule程序提出的私人议员法案，不是政府法案。11月27日下议院宣读二读动议后有人提出反对，因此法案没有获得二读通过，仍未进入委员会审议；页面列明继续进入委员会还需要财政决议。文本中的禁止、检查、暂停、扣押和销毁权目前均无约束力，也没有政府正式支持、时间表或已确定的算力阈值。",
+          "supporting_details": "法案拟对不遵守检查、暂停、保全或紧急指令的行为处以最高两年监禁，并处至少10万英镑、全球营业额2%或相关资本2%三者中最高者的罚款；持续违法还可按日追加罚款。上述数字同样只是提案内容。",
+          "impact": ""
+        },
+        {
+          "title": "Anthropic推迟下一代模型预训练，并宣布14天递归改进等待期",
+          "what": "Anthropic首席执行官Dario Amodei于11月30日披露，公司已把下一代前沿基础模型的预训练从11月推迟至次年1月，至少延迟六周，用于加强模型权重安全和模型对齐；若届时安全与安保进展仍不满意，延迟将继续。公司还宣布，在新模型显著推进能力前沿后，将至少等待14天再把它用于提升后继模型能力，避免新模型立即加速下一轮研发；安全研究不受该等待期限制。Anthropic称这一决定并非由已发生的安全事故触发，而是主动提高放行门槛。",
+          "why_it_matters": "这提供了少见的真实停训案例：安全承诺不只影响发布，而是实际改变预训练开始时间，并首次给“模型参与构建后继模型”设置明确的日历等待期。对模型供应和采购判断而言，这意味着前沿能力上新节奏可能因权重防护、对齐和递归研发风险被延后；但14天明显短于Amodei倡议立法采用的60至90天，也没有覆盖所有小规模内部研发。",
+          "evidence": "至少六周延迟已由Anthropic招股说明书中此前披露的“超过一个月”停训及11月30日CEO公告相互印证；14天等待期和可延长至1月之后的条件来自公司负责人正式披露。两者都是Anthropic自愿政策，没有外部法律强制、行业共同约束或独立审计结论；公开材料未提供目标模型名称、训练算力或产品发布日期，因此不能把预训练延迟机械等同为某一产品恰好延迟六周。",
+          "supporting_details": "Anthropic称延迟期间把更多人力转向安全和监控，并修复超过1.8万个内部安全问题；该数字是公司口径。公司同时表示曾推迟一个前沿模型的完整内部部署并暂停新前沿模型的普遍发布，但未公开对应模型和重新放行条件。",
+          "impact": ""
+        }
+      ],
+      "recommendations": [],
+      "sources": [
+        {
+          "name": "EUR-Lex：Regulation (EU) 2026/1744",
+          "date": "2026-07-24",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R1744",
+          "evidence_strength": "强"
+        },
+        {
+          "name": "UK Parliament：Artificial Superintelligence Bill（Bill 142, 2026-27）",
+          "date": "2026-11-25",
+          "url": "https://publications.parliament.uk/pa/bills/cbill/59-02/0142/260142.pdf",
+          "evidence_strength": "强"
+        },
+        {
+          "name": "UK House of Commons：Votes and Proceedings, 27 November 2026",
+          "date": "2026-11-27",
+          "url": "https://commonsbusiness.parliament.uk/Document/108637/Pdf?subType=LargePrint",
+          "evidence_strength": "强"
+        },
+        {
+          "name": "Anthropic：IPO Prospectus",
+          "date": "2026-11-10",
+          "url": "https://ipo.anthropic.com/documents/us/prospectus.pdf",
+          "evidence_strength": "强"
+        },
+        {
+          "name": "Reuters：Anthropic CEO outlines recursive-improvement waiting period",
+          "date": "2026-11-30",
+          "url": "https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/",
+          "evidence_strength": "中"
+        }
+      ],
+      "updatedAt": "2026-12-03T00:33:48.771Z"
+    },
     {
       "id": "frontier-regulation:2026-11-26",
       "radarKey": "frontier-regulation",
