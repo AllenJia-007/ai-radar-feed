@@ -2,8 +2,44 @@
   "schemaVersion": 1,
   "radarKey": "finance-ai-cases",
   "radarTitle": "财经 AI 案例",
-  "updatedAt": "2026-12-03T00:12:57.032Z",
+  "updatedAt": "2026-12-04T00:15:15.319Z",
   "reports": [
+    {
+      "id": "tax-digital-ai:2026-12-04",
+      "radarKey": "finance-ai-cases",
+      "radarTitle": "财经 AI 案例",
+      "reportDate": "2026-12-04",
+      "headline": "【税务数字化】Intuit把全年费用检查接入QuickBooks，计税仍由确定性引擎承担",
+      "conclusion": "",
+      "briefVersion": 2,
+      "currentStatus": null,
+      "items": [
+        {
+          "title": "【税务数字化】Intuit把全年费用检查接入QuickBooks，计税仍由确定性引擎承担",
+          "what": "Intuit于2026年12月3日宣布开放2026税年TurboTax产品线。其中，面向美国小企业的Experts for Business新增连接QuickBooks的常驻税务节省Agent：全年检查费用、准备税务节省方案，并支持从Excel、PDF、CSV提取资料。作业位置由申报季资料准备，前移至日常账务与费用检查。\n\n公告明确，TurboTax Intelligence以确定性税额计算引擎为基础，AI承担资料准备等工作。产品服务页另明确专家的季度账簿核对、税务建议与申报职责。需要区别的是，公告中的部分DIY用户“AI准备、专家复核签字并提交”新服务，要到本申报季稍后推出，不能视为已全面上线。",
+          "why_it_matters": "值得调整的是场景切片：可先验证“持续检查费用—补齐依据—专家处置—形成申报输入”的闭环，评估能否减少季末集中找资料和重复核对。它提供了税务Agent进入日常作业、同时保留独立计税权威的产品证据，但没有证明跨国集团可直接复制整套服务。",
+          "evidence": "阶段为厂商宣布产品可用，尚无本次新增Agent的具名企业生产案例、使用规模或独立效果验证。适用环境是美国个人及小企业税务；服务页列示的Expert 365 Business资格限独资经营者及单成员LLC，不应泛化为大型公司所得税能力。该服务页未标发布日期，12月4日核查；其专家职责可作边界佐证，不能单独证明新Agent已交付。公告中的未来功能仍需后续核验。",
+          "supporting_details": "对集团的建议性判断：若试验费用税务检查，应先明确可读取的账簿、凭证范围和适用法域，保留原始资料、判断依据、专家修改及批准记录。Agent输出进入待办或底稿，由责任人处置；规则计算、独立对账与申报放行分别验收，避免把持续监测直接等同于自动申报。",
+          "impact": ""
+        }
+      ],
+      "recommendations": [],
+      "sources": [
+        {
+          "name": "Intuit官方公告：2026税年TurboTax产品线、全年费用Agent及确定性计税架构",
+          "date": "2026-12-03",
+          "url": "https://investors.intuit.com/news-events/press-releases/detail/1335/intuit-advances-ai-human-intelligence-leadership-for-tax-year-2026-with-turbotax-intelligence-and-expansion-of-full-service-filing-locations",
+          "evidence_strength": "中"
+        },
+        {
+          "name": "TurboTax Experts for Business官方服务及条款（未标发布日期；2026-12-04核查）",
+          "date": null,
+          "url": "https://turbotax.intuit.com/small-business-taxes/",
+          "evidence_strength": "强"
+        }
+      ],
+      "updatedAt": "2026-12-04T00:15:15.319Z"
+    },
     {
       "id": "tax-digital-ai:2026-12-03",
       "radarKey": "finance-ai-cases",
