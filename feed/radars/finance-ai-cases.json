@@ -2,8 +2,44 @@
   "schemaVersion": 1,
   "radarKey": "finance-ai-cases",
   "radarTitle": "财经 AI 案例",
-  "updatedAt": "2026-12-05T00:10:51.926Z",
+  "updatedAt": "2026-12-07T07:53:03+08:00",
   "reports": [
+    {
+      "id": "finance-ai-cases:2026-12-07",
+      "radarKey": "finance-ai-cases",
+      "radarTitle": "财经 AI 案例",
+      "reportDate": "2026-12-07",
+      "headline": "微软把AI嵌入月结解释、预测问数和全球催收，财务人员保留判断与处置",
+      "conclusion": "",
+      "briefVersion": 2,
+      "currentStatus": null,
+      "items": [
+        {
+          "title": "微软把AI嵌入月结解释、预测问数和全球催收，财务人员保留判断与处置",
+          "what": "微软财务团队披露了三类已进入日常作业的流程嵌入型AI：月结评论Agent从财务数据提取初步洞察并起草月末结果的第一版解释，内部Forecast Q&A Agent只依据指定材料回答预测差异问题；全球资金管理下的催收流程则把客户、发票与付款数据汇总后，由AI排序案件、生成摘要与回复草稿并辅助路由。Agent负责准备信息和初稿，财务人员继续判断业绩驱动因素、挑战预测假设并决定业务行动；催收经理处理需要关系判断和协商的案件，合规问题超出可信资料范围时仍交给专家。微软称全球催收团队在生产部署后，电话准备时间减少40%。",
+          "why_it_matters": "这组案例把企业财务AI的现实边界讲得较清楚：同一家公司已把AI从单次问答推进到月结、预测和回款的固定工作节点，但系统主要承担取数、归纳、排序和起草，最终解释、预测挑战、客户处置与合规责任仍由人承担。它说明可迁移的路径不是让通用Agent直接记账或作出财务结论，而是先把可信数据、标准工作清单和升级路径嵌入流程，再把人的注意力集中到例外与判断。",
+          "evidence": "12月2日官方文章首次集中披露月结评论Agent和Forecast Q&A Agent的具体分工，但没有给出用户数、准确率、覆盖实体或独立验证，因此应视为微软“客户零号”的生产经验披露，而不是可外推的规模化效果。40%的数字来自微软6月对全球催收生产流程的公司口径，覆盖其全球催收团队的电话准备环节，并非12月新增成效；材料没有证明Agent能自主确认月结解释、修改预测、作出最终合规判断或执行高风险财务动作。",
+          "supporting_details": "全球催收流程先将分散系统整合到SAP与Dynamics 365，再嵌入案件优先级、客户交互摘要、回复草稿和路由；微软称该团队有逾1,000名催收人员。这里不采用“释放数十万小时”等更宽口径估计，以避免混合自动化、数据整合和AI带来的影响。",
+          "impact": ""
+        }
+      ],
+      "recommendations": [],
+      "sources": [
+        {
+          "name": "Microsoft Source Asia｜Modernizing Finance for the AI Era: Four Lessons from Microsoft’s Transformation Journey",
+          "date": "2026-12-02",
+          "url": "https://news.microsoft.com/source/asia/2026/12/02/modernizing-finance-for-the-ai-era-four-lessons-from-microsofts-transformation-journey/",
+          "evidence_strength": "强"
+        },
+        {
+          "name": "Microsoft Inside Track｜Streamlining finance cash collection at Microsoft with AI",
+          "date": "2026-06-04",
+          "url": "https://www.microsoft.com/insidetrack/blog/streamlining-finance-cash-collection-at-microsoft-with-ai/",
+          "evidence_strength": "强"
+        }
+      ],
+      "updatedAt": "2026-12-07T07:53:03+08:00"
+    },
     {
       "id": "tax-digital-ai:2026-12-05",
       "radarKey": "finance-ai-cases",
