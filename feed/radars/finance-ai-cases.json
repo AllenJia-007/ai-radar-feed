@@ -2,8 +2,44 @@
   "schemaVersion": 1,
   "radarKey": "finance-ai-cases",
   "radarTitle": "财经 AI 案例",
-  "updatedAt": "2026-12-07T00:43:09.707Z",
+  "updatedAt": "2026-12-08T08:00:00+08:00",
   "reports": [
+    {
+      "id": "finance-ai-cases:2026-12-08",
+      "radarKey": "finance-ai-cases",
+      "radarTitle": "财经 AI 案例",
+      "reportDate": "2026-12-08",
+      "headline": "CLA、Hiline与Arclow让总账Agent处理真实客户月结，会计师复核并签字",
+      "conclusion": "",
+      "briefVersion": 2,
+      "currentStatus": null,
+      "items": [
+        {
+          "title": "CLA、Hiline与Arclow让总账Agent处理真实客户月结，会计师复核并签字",
+          "what": "Digits于12月7日宣布，其内置在Agentic General Ledger（智能总账）中的会计Agent，已由CLA、Hiline、Arclow等会计师事务所用于真实客户账簿。事务所可以交给Agent执行或定时运行月结清单、对账、应计准备、客户入驻后的账簿首轮复核与诊断；Agent使用总账原生工具，每一步以独立Agent身份进入与人工相同的审计轨迹，遇到需要专业判断的事项则交回人工。会计师继续负责检查结果、处理判断事项并最终批准和签字；Digits称，两个月合作测试中，监督会计师复核了1,200多项Agent完成的月结任务，其中超过90%被评为正确且完整。",
+          "why_it_matters": "这是任务委托/Agent型案例：AI不只回答问题或提出建议，而是在账簿系统内完成多步骤月结作业，再把结果和例外交给会计师复核。它显示出一条更具体的生产边界——Agent可以承担可追溯、受权限和锁账期约束的执行工作，但会计责任、专业判断和最终签字仍由人承担；这一结论目前只适用于Digits合作事务所面向中小企业客户的场景，不能外推为无人月结已经成熟。",
+          "evidence": "当前证据是厂商于12月7日披露的两个月合作测试，并同时向全部Digits Certified Firm合作伙伴开放；测试使用真实客户账簿，但效果数字由厂商汇总，尚无独立审计，也未披露各事务所、客户数量、任务类型分布或最终签字后的差错率。CLA材料证明其参与了产品共创和真实账簿使用；Hiline与Arclow则给出了已执行人工重任务、客户入驻首轮复核和账簿诊断的具体反馈。现有证据仍不支持Agent在无人工复核下独立完成高风险记账或月结。",
+          "supporting_details": "Agent继承客户历史、交易与凭证、供应商和客户、科目以及既往会计决定，并遵守事务所配置的角色、审批和锁账期；完成工作后把结果、来源与待判断事项一并返回人工。Digits表示，会计师每次标记不能签字的结果都会转化为后续测试，但尚未发布按任务拆分的完整基准。",
+          "impact": ""
+        }
+      ],
+      "recommendations": [],
+      "sources": [
+        {
+          "name": "Digits｜Meet your digits—the first accounting agents you can count on",
+          "date": "2026-12-07",
+          "url": "https://digits.com/blog/meet-your-digits/",
+          "evidence_strength": "强"
+        },
+        {
+          "name": "Digits Financial via GlobeNewswire｜Digits Launches the First Ledger-Harnessed Agents for SMB Accounting",
+          "date": "2026-12-07",
+          "url": "https://www.globenewswire.com/news-release/2026/12/07/3416361/0/en/digits-launches-the-first-ledger-harnessed-agents-for-smb-accounting.html",
+          "evidence_strength": "中"
+        }
+      ],
+      "updatedAt": "2026-12-08T08:00:00+08:00"
+    },
     {
       "id": "tax-digital-ai:2026-12-07",
       "radarKey": "finance-ai-cases",
