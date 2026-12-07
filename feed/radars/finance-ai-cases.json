@@ -2,8 +2,44 @@
   "schemaVersion": 1,
   "radarKey": "finance-ai-cases",
   "radarTitle": "财经 AI 案例",
-  "updatedAt": "2026-12-07T07:53:03+08:00",
+  "updatedAt": "2026-12-07T00:43:09.707Z",
   "reports": [
+    {
+      "id": "tax-digital-ai:2026-12-07",
+      "radarKey": "finance-ai-cases",
+      "radarTitle": "财经 AI 案例",
+      "reportDate": "2026-12-07",
+      "headline": "【税务数字化】BDO将税务复核Agent从个人原型推广至400多名专业人员",
+      "conclusion": "",
+      "briefVersion": 2,
+      "currentStatus": null,
+      "items": [
+        {
+          "title": "【税务数字化】BDO将税务复核Agent从个人原型推广至400多名专业人员",
+          "what": "微软12月3日发布BDO USA访谈，披露税务质量检查Agent Tara进入申报前复核流程；BDO官方案例进一步说明，现已有400多名专业人员使用。Tara处理查找PDF、核对底稿数字、追溯来源和起草复核说明等准备工作，税务复核人验证结果、处理问题并作出判断，专业人员继续对交付物签署负责。\n\n这项能力起于税务业务人员提出的实际复核问题：Senior Tax Manager Yvonne Ofori依据Tax Principal Cassie Hartogs的想法，用已获许可的Copilot搭建原型。业务领导根据使用扩散与实际效果选择推广，IT再用Copilot Studio补充规模部署所需的测试、访问控制和审批；原业务构建者继续维护Agent的知识。BDO案例说明，扩大推广前，领导层曾专门测试准确性。",
+          "why_it_matters": "这为集团税务提供了一个较具体的切入点：先把资料追溯、数字勾稽准备和复核说明制备交给AI，保留专家的复核与签署。更有参考价值的是复用路径——业务人员发现需求并验证，业务负责人决定是否扩展，IT承担可靠性与权限控制，税务专家持续维护内容；这能为金种子用户的个人工具何时升为团队能力提供依据。",
+          "evidence": "属于具名机构已实际使用的案例，证据来自BDO自述及微软访谈，未独立审计。400多人是使用规模，不等于全部申报均自动处理；公开材料没有披露准确率测试方法、漏检率、重大性标准和按税种的覆盖范围。BDO网页未标发布日期，本次于12月7日核查，以12月3日微软访谈作为近七天新增公开证据。潜在新增产能属于估算，不作为已实现收益。",
+          "supporting_details": "对集团的实施建议：可选一类申报底稿先验证“输入资料—数字来源—AI复核初稿—人工结论”的完整链路，并比较漏检、误报及复核用时。推广前明确业务内容维护人、测试与技术接管责任，以及资料权限；不能仅凭个人原型受欢迎就直接用于组织级申报放行。以上是我方落地判断。",
+          "impact": ""
+        }
+      ],
+      "recommendations": [],
+      "sources": [
+        {
+          "name": "微软官方客户访谈：BDO USA员工自建Agent及Tara规模化路径",
+          "date": "2026-12-03",
+          "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/03/how-do-you-scale-employee-built-ai-agents-across-the-business-lessons-from-bdo-usa/",
+          "evidence_strength": "中"
+        },
+        {
+          "name": "BDO USA官方Tara案例（未标发布日期；2026-12-07核查）",
+          "date": "2026-12-07",
+          "url": "https://www.bdo.com/case-studies/built-in-two-days-saving-hours-on-every-return",
+          "evidence_strength": "中"
+        }
+      ],
+      "updatedAt": "2026-12-07T00:43:09.707Z"
+    },
     {
       "id": "finance-ai-cases:2026-12-07",
       "radarKey": "finance-ai-cases",
