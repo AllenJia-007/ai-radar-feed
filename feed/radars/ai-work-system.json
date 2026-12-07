@@ -2,8 +2,70 @@
   "schemaVersion": 1,
   "radarKey": "ai-work-system",
   "radarTitle": "AI 工作系统",
-  "updatedAt": "2026-11-29T23:35:28.321Z",
+  "updatedAt": "2026-12-07T00:27:51.291Z",
   "reports": [
+    {
+      "id": "ai-work-system:2026-12-07",
+      "radarKey": "ai-work-system",
+      "radarTitle": "AI 工作系统",
+      "reportDate": "2026-12-07",
+      "headline": "AWS公开可恢复的软件工厂，OpenAI让Agent跨会话积累知识",
+      "conclusion": "",
+      "briefVersion": 2,
+      "currentStatus": null,
+      "items": [
+        {
+          "title": "AWS开源Strands Factory，把长期工程任务交给可恢复的软件工厂",
+          "what": "AWS的Strands团队开源Strands Factory后，工程团队可以把问题分流、缺陷复现、带测试的修复、拉取请求审查、跨语言移植和定期代码维护交给一个持续数小时工作的软件工厂，而不是在聊天中逐步催促单个编码助手。它把每个GitHub问题、拉取请求、Slack线程或网页会话绑定为可恢复的持久会话，并将持有凭证、会话和记忆但没有Shell的Agent运行时，与拥有Shell、Git和40 GiB持久卷却拿不到主GitHub令牌的执行沙箱分开；编排Agent可调用无旧上下文的专业子Agent，结束时再由独立批评Agent读取文件、重跑测试并核对GitHub结果，不达标最多退回三次。由此形成的分工是：集团平台部署并维护AWS账户、身份入口、运行时、沙箱、记忆、审计和分支保护；领域团队把本地流程、角色和验收条件写进Skill与GOALS.md，用现有实现、规范和测试定义“完成”，维护者仍审批每个合并。",
+          "why_it_matters": "这把可委派单位从一次代码生成扩大到有状态、跨入口、可定时且能自检的日常工程队列，并把“如何证明做完”作为运行时的一部分。Strands团队称其自用部署Strandly已承担大量日常工程工作，并用于构建Rust版Harness与SDK；该项目记录291项自主决策，其中24项约占8%由工程师等人员修改，说明规模化价值来自平台持久化与验证回路，领域专家仍集中在前置消歧、规格、测试覆盖和最终放行。",
+          "evidence": "这是2026年11月30日公开的Apache 2.0参考架构，代码和安全模型可查，但项目仍标为实验性，Rust Harness与SDK也处开发者预览。厂商披露的内部使用和构建结果尚无外部复现；其安全模型明确不阻止提示注入，只限制注入后的可达范围，要求独立AWS账户、最小权限机器人账号、操作白名单、审计任务和必须人工批准的分支保护。官方还承认该方法最适合目标低歧义、已有实现和廉价测试判据的任务，对定义模糊的工作可靠性仍未解决。",
+          "supporting_details": "Strands Factory随附14个Skill；子Agent默认从空上下文起步，审查角色可移除写入工具，编排Agent必须自行复核高风险结论。Rust项目按14个阶段运行，每阶段由三名独立审查Agent检查正确性、API设计和与规格的一致性；长构建每9小时启动新会话，并从分支中的代码和规格恢复，而不依赖前一会话的隐式记忆。",
+          "impact": ""
+        },
+        {
+          "title": "OpenAI为Agents API加入跨会话记忆与历史检索",
+          "what": "OpenAI在公测版Agents API中新增两类可由多个会话复用的项目级存储：memory保存带路径和版本号、可由Agent与应用共同读写的文本笔记，history收录绑定到同一存储的会话，供Agent搜索并读取原始消息。这样，客服、研究或运营Agent可以在新会话中继续使用已确认的偏好、决策和过往处理记录，不必把全部旧对话重新塞进提示词；应用还可检查工具实际取回了哪些内容，并用expected_revision阻止过期写入覆盖新版本。由此形成的分工是：集团平台负责存储创建、会话绑定、访问与删除、冲突处理和保留政策，领域团队负责规定什么值得记、笔记如何组织、哪些历史可检索，以及怎样验证召回结果是否适合当前任务。",
+          "why_it_matters": "这使长期上下文从单会话压缩摘要变成可显式管理的知识层，并区分“Agent提炼出的可编辑结论”和“可追溯的原始会话”。对组织型Agent而言，领域知识可以跨任务积累，同时由应用侧查看、纠正或删除；但机制只提供存储和检索，并不会自动保证笔记正确、及时或适用于新场景，知识维护责任没有消失。",
+          "evidence": "该能力已出现在OpenAI官方文档和线上API，但Agents API整体仍为public beta。官方说明只有配置history工具并绑定到存储的会话才会进入可检索历史，memory的自定义说明会替换默认记忆指导；Agents API目前只支持美国数据驻留且不支持零数据保留，即使执行沙箱自托管也不例外。独立开发者在12月6日对线上API做了小规模测试，验证新会话能读取前一会话写入的笔记以及版本冲突会返回409；这证明基本机制可用，不代表在多人、长期生产知识库中的召回质量、权限隔离和维护成本已经得到规模验证。",
+          "supporting_details": "memory与history可以独立启用；省略store_id会为会话创建新存储，复用同一store_id才会跨会话共享。应用可直接管理memory笔记、列出history中的会话，并从会话items检查检索结果。",
+          "impact": ""
+        }
+      ],
+      "recommendations": [],
+      "sources": [
+        {
+          "name": "Strands Agents｜Strands Factory: how we build software with autonomous agents",
+          "date": "2026-11-30",
+          "url": "https://strandsagents.com/blog/introducing-strands-factory/",
+          "evidence_strength": "强"
+        },
+        {
+          "name": "Strands Agents GitHub｜Strands Factory security model",
+          "date": "2026-11-30",
+          "url": "https://github.com/strands-agents/devtools/blob/main/strands-factory/docs/security.md",
+          "evidence_strength": "强"
+        },
+        {
+          "name": "OpenAI Developers｜Reuse memory and history across sessions",
+          "date": "2026-12-04",
+          "url": "https://developers.openai.com/api/docs/guides/agents-api/sessions/memory-and-history",
+          "evidence_strength": "强"
+        },
+        {
+          "name": "OpenAI Developers｜Agents API overview",
+          "date": "2026-12-04",
+          "url": "https://developers.openai.com/api/docs/guides/agents-api/overview",
+          "evidence_strength": "强"
+        },
+        {
+          "name": "Sulat AI & Tech News｜OpenAI Agents API memory and history live test",
+          "date": "2026-12-06",
+          "url": "https://news.sulat.com/2026/12/06/openai-agents-api-memory/",
+          "evidence_strength": "中"
+        }
+      ],
+      "updatedAt": "2026-12-07T00:27:51.291Z"
+    },
     {
       "id": "ai-work-system:2026-11-30",
       "radarKey": "ai-work-system",
