@@ -2,8 +2,44 @@
   "schemaVersion": 1,
   "radarKey": "finance-ai-cases",
   "radarTitle": "财经 AI 案例",
-  "updatedAt": "2026-12-08T08:00:00+08:00",
+  "updatedAt": "2026-12-08T00:11:51.774Z",
   "reports": [
+    {
+      "id": "tax-digital-ai:2026-12-08",
+      "radarKey": "finance-ai-cases",
+      "radarTitle": "财经 AI 案例",
+      "reportDate": "2026-12-08",
+      "headline": "【税务数字化】新加坡明确GST集团InvoiceNow起点，并调整新增强制注册者报送时间",
+      "conclusion": "",
+      "briefVersion": 2,
+      "currentStatus": null,
+      "items": [
+        {
+          "title": "【税务数字化】新加坡明确GST集团InvoiceNow起点，并调整新增强制注册者报送时间",
+          "what": "IRAS于2026年12月7日更新GST InvoiceNow官方安排。现有GST集团及分部的所有成员自2031年4月1日起提交发票数据；2031年4月1日及以后申请GST集团或分部注册的成员，则从相应注册日期开始。这里的GST集团是税务注册安排，不能直接等同于集团控股关系。\n\n对于2028年4月1日及以后申请强制GST注册的企业，报送起点明确为申请月份之后第六个月的首日。例如，2028年4月24日申请，须从同年10月1日报送。它与新增自愿注册者从GST注册生效日起报送的安排不同。企业因此需要分别管理申请日期、注册生效日期和InvoiceNow报送起点。\n\nIRAS更新日志同时确认第三版指南新增或澄清第三方代报、POS及简化税务发票汇总、反向征税企业排除资格、重报与GST类别代码等事项。",
+          "why_it_matters": "这会改变集团新加坡实体的分批接入计划和报送范围判断。仅按单体营业规模或GST注册日期安排上线，可能错误套用集团成员或新增强制注册者的时间表。对共享服务和统一ERP而言，应把税务注册结构及报送起点作为系统配置，区分开票、收票、送达IRAS与GST申报的状态，避免把接入Peppol等同于完成税务报送。",
+          "evidence": "状态为税局正式发布的指引与未来实施时间安排，本次并非宣布所有企业即刻适用，也不证明AI或Agent已投入生产。关键时间点已由12月7日官方网页核验；但检索取得的同路径PDF仍显示3月9日第二版，未成功取得第三版全文，因此不推断第三方代报、重报及排除资格的具体新增条件。未来阶段的法定效力及个别实体安排仍应对照届时法规和IRAS通知。",
+          "supporting_details": "对集团的实施判断：先按实体梳理单独注册、GST集团及分部身份，再记录适用阶段和报送起点；对由共享服务或服务商代报的链路，第三版全文核实后再确定授权、汇总、重报和代码映射规则。本次只据已核实的官方时间表调整规划，不据版本未核实的细节改生产接口。",
+          "impact": ""
+        }
+      ],
+      "recommendations": [],
+      "sources": [
+        {
+          "name": "IRAS：GST InvoiceNow Requirement（2026-12-07更新的官方实施时间表）",
+          "date": "2026-12-07",
+          "url": "https://www.iras.gov.sg/taxes/goods-services-tax-%28gst%29/gst-invoicenow-requirement",
+          "evidence_strength": "强"
+        },
+        {
+          "name": "IRAS Latest Updates：第三版指南更新说明",
+          "date": "2026-12-07",
+          "url": "https://www.iras.gov.sg/latest-updates/1",
+          "evidence_strength": "强"
+        }
+      ],
+      "updatedAt": "2026-12-08T00:11:51.774Z"
+    },
     {
       "id": "finance-ai-cases:2026-12-08",
       "radarKey": "finance-ai-cases",
