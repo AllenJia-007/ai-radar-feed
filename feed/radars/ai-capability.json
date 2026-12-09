@@ -2,8 +2,72 @@
   "schemaVersion": 1,
   "radarKey": "ai-capability",
   "radarTitle": "AI 能力",
-  "updatedAt": "2026-11-25T01:13:49.862Z",
+  "updatedAt": "2026-12-09T00:53:24.938Z",
   "reports": [
+    {
+      "id": "ai-capability:2026-12-09",
+      "radarKey": "ai-capability",
+      "radarTitle": "AI 能力",
+      "reportDate": "2026-12-09",
+      "headline": "AI开始适应陌生环境和专业桌面，但完整知识工作仍受非编码环节限制",
+      "conclusion": "",
+      "briefVersion": 2,
+      "currentStatus": null,
+      "items": [
+        {
+          "title": "ARC‑AGI‑3显示模型能在陌生环境中建立并修正外部状态模型",
+          "what": "ARC Prize于12月4日公布2026年结果：ARC‑AGI‑3不给规则和目标，系统必须试探动作、记住环境变化、推断目标并修正计划；今年3月前沿模型在该基准上接近零分，到年末GPT‑6.2 Astra基础系统达到56%，加入可跨动作保存推理状态的提供方适配器后达到100%。公开竞赛中，Tufa Labs以72.56%获第一，其Agent会先编写环境模拟器，在消耗真实动作前试验计划；另一个获奖方案在预测失败时修改自己的Python世界模型，说明增量不只来自更长推理，而来自把观察压缩成可检索、可执行、可纠错的符号状态。",
+          "why_it_matters": "这改变了对通用Agent在陌生任务中只能依赖预训练知识或被动试错的判断：模型与外部记忆、代码工具结合后，已经能在没有明示规则的互动环境里形成临时“工作模型”，用它规划后续动作。对长任务而言，决定性能力开始从单次回答质量转向能否持续保存失败经验、验证假设并更新状态；但100%是特定模型加专用适配器的系统成绩，不代表基础模型或一般Agent已经具备同等适应能力。",
+          "evidence": "ARC‑AGI‑3是封闭规则、可客观计分的互动基准，竞赛获奖方案与论文已开源；GPT‑6.2 Astra的100%结果由ARC Prize与模型提供方核验，但适配器本身并非公开竞赛方案。基准只有有限游戏环境，所需动作和反馈比真实企业流程更干净；ARC团队同时把开放式发明以及“人机组合是否优于纯AI”列为下一代仍未解决的缺口，因此不能把基准饱和等同于通用人工智能。",
+          "supporting_details": "同届ARC‑AGI‑2私人评测中，四支队伍在无网络、受限算力条件下超过85%，冠军达到91%，高于上年24.03%；这进一步说明可验证任务上的代码生成、检查与多Agent比较已经成熟得很快，但成绩仍依赖明确的评判函数。",
+          "impact": ""
+        },
+        {
+          "title": "专业桌面Agent已能交付部分工程任务，但最强系统仍只通过44%",
+          "what": "Vals在12月2日更新CUA‑bench Work，用40个任务测试Agent仅靠屏幕、键盘和鼠标操作Blender、FreeCAD、KiCad、3D Slicer、DaVinci Resolve等八类专业软件；环境关闭网络、终端和脚本接口，每项最多运行20小时，必须保存可由独立评分器检查的真实文件。Claude Opus 5.5以43.59%通过率领先，Gemini 4 Carbon为30%，GPT‑6.2 Sol为25%；系统已能完成视频剪辑与混音、OBS直播场景、Blender材质、部分电路板和医学影像规划，但40项中有20项没有任何模型通过。",
+          "why_it_matters": "这给“Computer Use可以做专业工作”划出了更可信的边界：Agent不再只会网页表单和短操作，已经能在没有API的复杂桌面软件里连续工作数小时并交付文件；同时，当前能力更适合在结果可检查、失败可重做的任务上承担执行，而不能据此撤掉专业人员。失败往往不是完全不会做，而是漏掉一个交付物、改坏必须保留的内容、让早期错误传遍后续步骤，或反复操作直到超时，这些都要求独立验收而不是相信Agent的完成报告。",
+          "evidence": "七个模型使用同一Valkyrie评测Harness、同一系统提示和截图—鼠标键盘动作集，每个任务一次有效尝试；评分器在另一台机器读取保存文件，只有全部加权里程碑满分才算通过。样本只有每款应用五项任务，固定Ubuntu版本且离线，不代表所有专业软件；成本和耗时也很高，领先模型平均每项约36.46美元、5小时41分，且211次失败中36%虽取得至少75%部分分仍被判不合格。",
+          "supporting_details": "应用差异很大：CARLA共35次尝试有28次通过，而FreeCAD仅1次、3D Slicer仅1次、KiCad仅3次。更长运行时间与得分在所有模型上均为负相关，说明单纯延长操作时长尚不能稳定补救规划和自检缺口。",
+          "impact": ""
+        },
+        {
+          "title": "编码Agent让社会科学家启动更多实证项目，却未提高论文完成量",
+          "what": "Anthropic Institute于12月7日公布一项六个月随机试验：400名此前未使用编码Agent的社会科学家获得两个月Claude Max与教程，另有560人作为对照。试用结束数月后，处理组仍有46%经常使用编码Agent，31%自费续订；他们主要把AI用于数据清洗、分析编码、稳健性检验和修改论文，六个月内启动的实证项目比对照组多14%，但公开或投稿的论文没有显著增加，论文质量和估计工作量也没有可检测的提升。",
+          "why_it_matters": "这是少见的真实知识工作随机证据，说明可用性和局部能力已足以改变研究者行为并增加项目启动量，但“编码更快”不会自动转化为完整产出。研究设计、数据获取、论证和写作仍是独立瓶颈；只有把Agent嵌入更广的工作流、覆盖真正限制产出的环节，局部效率才可能变成端到端生产率。因此，短期可托付的是实证研究中的执行环节，而不是整篇研究的自主完成。",
+          "evidence": "研究预先登记，处理组与对照组在基线时都不使用编码Agent，六个月问卷回复率分别为82%和79%；启动项目增加14%的估计控制了基线特征与既有产出。但试验只观察六个月，论文完成周期可能更长；质量由Claude Opus 5.5自动评分，且早期采用者并非随机分组，其更高论文产出不能归因于Agent本身。结果也仅覆盖社会科学家和Claude Code，不应直接外推到其他知识职业或模型。",
+          "supporting_details": "处理组相较对照组更常用AI做数据清洗（34%比25%）、分析编码（42%比35%）和稳健性检验（39%比28%），却没有明显增加选题、理论构建、研究设计和数据收集阶段的AI使用；这与完整产出没有上升的结果相互印证。",
+          "impact": ""
+        }
+      ],
+      "recommendations": [],
+      "sources": [
+        {
+          "name": "ARC Prize｜ARC Prize 2026 Results & Analysis",
+          "date": "2026-12-04",
+          "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+          "evidence_strength": "强"
+        },
+        {
+          "name": "Vals AI｜CUA-bench Work",
+          "date": "2026-12-02",
+          "url": "https://www.vals.ai/benchmarks/cua_work",
+          "evidence_strength": "强"
+        },
+        {
+          "name": "Anthropic Institute｜Can coding agents accelerate social science?",
+          "date": "2026-12-07",
+          "url": "https://www.anthropic.com/research/social-science-rct",
+          "evidence_strength": "强"
+        },
+        {
+          "name": "Anthropic Institute Working Paper｜Coding Agents in the Social Sciences",
+          "date": "2026-12-07",
+          "url": "https://www.anthropic.com/research/working-papers/2026-03",
+          "evidence_strength": "强"
+        }
+      ],
+      "updatedAt": "2026-12-09T00:53:24.938Z"
+    },
     {
       "id": "ai-capability:2026-11-25",
       "radarKey": "ai-capability",
