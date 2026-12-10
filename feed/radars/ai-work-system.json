@@ -2,8 +2,44 @@
   "schemaVersion": 1,
   "radarKey": "ai-work-system",
   "radarTitle": "AI 工作系统",
-  "updatedAt": "2026-12-07T00:27:51.291Z",
+  "updatedAt": "2026-12-10T00:14:12.412Z",
   "reports": [
+    {
+      "id": "ai-work-system:2026-12-10",
+      "radarKey": "ai-work-system",
+      "radarTitle": "AI 工作系统",
+      "reportDate": "2026-12-10",
+      "headline": "Google把团队Agent做成有独立身份的Workspace同事",
+      "conclusion": "",
+      "briefVersion": 2,
+      "currentStatus": null,
+      "items": [
+        {
+          "title": "Google把团队Agent做成有独立身份的Workspace同事",
+          "what": "Google 12月9日把Gemini agent带入Gmail、Chat、Docs、Sheets、Slides等Workspace入口，并推出面向个人或团队的专用Agent“minis”。用户可以从邮件或聊天直接委派跨应用、定时或长时间任务；任务在云端持续执行，团队mini拥有独立的Workspace账号、邮箱、Drive、Calendar和云端计算环境，默认看不到个人数据，只有被分享的文件夹、邮件线程和Chat空间才构成其工作上下文。人与系统的分工也随之明确：Google提供持续运行时、身份、隔离沙箱、Agent网关、审批和审计等公共底座，领域团队把成熟流程写成共享Skill、授予最小范围的数据与工具权限，并在对外发送或其他敏感动作前确认，在文档和聊天中共同检查结果。",
+          "why_it_matters": "这使可委派对象从绑定个人会话的助手，变成能在团队流程中被点名、交接、持续工作的数字同事。独立身份和外置任务状态解决了共享Agent最难的责任归属与上下文边界问题；领域团队可以复用集团级运行底座而不必自行搭建身份、沙箱和审计，同时仍掌握业务流程、知识范围和最终判断。不过，这只是Google Workspace内的一种产品路径，不能据此判断跨厂商的团队Agent形态已经普及。",
+          "evidence": "Gemini agent自12月9日起分阶段全球推出：新购Workspace Business Standard和Business Plus用户先获得应用内及独立网页、移动入口，Business Starter仅获得独立入口；现有符合条件的Business和Enterprise客户将在未来数周逐步开放，也可加入Beta加速。Minis仍处于预览并分批推出，Workspace公告称先开放团队mini，个人mini以及跨Chat、Docs和邮件的多人协作将在随后数周跟进；原生桌面应用、团队mini的Microsoft Entra ID支持及部分受监管行业控制也尚未普遍可用。当前证据主要来自Google公告和少量早期客户陈述，尚未证明跨组织、长周期运行的稳定性与规模效果。",
+          "supporting_details": "",
+          "impact": ""
+        }
+      ],
+      "recommendations": [],
+      "sources": [
+        {
+          "name": "Google Workspace Blog｜Welcome to the agentic workspace: introducing the Gemini agent and minis in Google Workspace",
+          "date": "2026-12-09",
+          "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+          "evidence_strength": "强"
+        },
+        {
+          "name": "Google Cloud Blog｜Scaling the Gemini agent for every business",
+          "date": "2026-12-09",
+          "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
+          "evidence_strength": "强"
+        }
+      ],
+      "updatedAt": "2026-12-10T00:14:12.412Z"
+    },
     {
       "id": "ai-work-system:2026-12-07",
       "radarKey": "ai-work-system",
