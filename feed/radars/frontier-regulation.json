@@ -2,8 +2,70 @@
   "schemaVersion": 1,
   "radarKey": "frontier-regulation",
   "radarTitle": "前沿 AI 监管",
-  "updatedAt": "2026-12-03T00:33:48.771Z",
+  "updatedAt": "2026-12-10T00:52:53.735Z",
   "reports": [
+    {
+      "id": "frontier-regulation:2026-12-10",
+      "radarKey": "frontier-regulation",
+      "radarTitle": "前沿 AI 监管",
+      "reportDate": "2026-12-10",
+      "headline": "加州AB 1与SB 27拟设前沿模型发布前评测、紧急停训和研发限速权",
+      "conclusion": "",
+      "briefVersion": 2,
+      "currentStatus": "美国加州：AB 1与SB 27于2026年12月7日提出，均属2027—2028会期提案，尚未经过委员会表决、两院通过和州长签署，当前不产生法律义务。美国联邦：Ban Artificial Superintelligence Act的H.R.10538仍停留在众议院监督与政府改革委员会，配套参议院版本S.5493仍停留在参议院商务、科学与交通委员会；截至本次核验无修订、听证、表决或行政部门正式立场变化。英国：Artificial Superintelligence Bill（Bill 142，2026—27）仍处二读前，二读排期为2027年2月5日，尚未成为法律。",
+      "items": [
+        {
+          "title": "加州AB 1拟把独立评测变成前沿模型内部使用和发布前的法定门槛",
+          "what": "加州众议员Rebecca Bauer-Kahan在2027—2028会期首日提出AB 1《AI安全标准、统一审查与执法法案》（ASSURE Act），把州政府此前报告中的“嵌入式评测员”和紧急制动建议转成正式法案。提案要求大型前沿模型开发者接受州方指定的独立评测监督，在模型内部使用或向外发布前评估并缓解灾难性风险，持续保持人工监督；加州紧急服务办公室（CalOES）可在紧急情况下命令暂停模型训练、使用或发布。法案还拟把关键安全事件的一般报告期限由15天缩至24小时、生命面临紧迫风险时缩至1小时，并将覆盖范围扩展至危险能力与失控事件。",
+          "why_it_matters": "这比现行SB 53以安全框架披露和事件报告为主的制度前进一步：如果通过，模型是否能在企业内部投入研发、是否能向客户供给，将先受独立评测与州方紧急命令约束，供应商不能只靠自我声明继续训练或发布。",
+          "evidence": "AB 1已于2026年12月7日提出，正式法案可在加州30天在册规则后开始审议；目前仍是提案，未有委员会审议结果、两院表决或州长签署，因此尚无强制评测或停训义务。具体门槛、执行细节和最终文本仍可能在立法过程中修改。",
+          "supporting_details": "该案由州众议长Robert Rivas、州参议员Steve Padilla等共同推动，加州总检察长Rob Bonta为赞助方之一；其公开条款还包括州方嵌入式评测员、扩大吹哨人保护和持续部署后监测。",
+          "impact": ""
+        },
+        {
+          "title": "加州SB 27拟允许CalOES限制递归式AI研发算力并推迟模型内部部署",
+          "what": "州参议员Josh Becker提出SB 27《保持人类对AI控制法案》，针对前沿模型被用于自动化AI研发、形成递归式能力加速的情形。提案要求大型前沿AI开发者每月公开经独立核验的算力分配，区分风险缓解、研发和客户服务；当能力增长超过开发者管理灾难性或安全风险的能力时，CalOES可限制用于前沿AI研发的算力、推迟或限制新模型在AI研发中的内部部署，并要求开发者把最低比例研发算力投入风险缓解。干预须有监管事实认定、考虑负担更小的替代办法并持续复核，触发条件消失后撤销。",
+          "why_it_matters": "该机制首次把“何时必须放慢”直接连到模型用于研发自身的速度和算力配置，而非等模型对外发布后再追责；若通过，最大的开发者即使不公开发布模型，也可能因内部自动化研发造成的风险而被州政府限速。",
+          "evidence": "SB 27于2026年12月7日提出，仍是加州州议会提案，尚未通过委员会、两院或州长签署，CalOES目前没有这些新增限速权。最终触发标准、数值门槛和程序保障仍待立法审议确定。",
+          "supporting_details": "法案建立在加州SB 53的安全透明、事故报告和吹哨人保护，以及SB 813的独立AI审计框架之上；本次新增的核心不是一般披露，而是满足条件时的研发节奏干预权。",
+          "impact": ""
+        }
+      ],
+      "recommendations": [],
+      "sources": [
+        {
+          "name": "California Assemblymember Rebecca Bauer-Kahan — AB 1 ASSURE Act announcement",
+          "date": "2026-12-07",
+          "url": "https://bauer-kahan.asmdc.org/press-releases/20261207-assemblymember-bauer-kahan-introduces-ab-1-ai-safety-standards-uniform",
+          "evidence_strength": "强"
+        },
+        {
+          "name": "California State Senator Josh Becker — Keeping Human Control of AI Act announcement",
+          "date": "2026-12-07",
+          "url": "https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure",
+          "evidence_strength": "强"
+        },
+        {
+          "name": "California Department of Justice — Attorney General Bonta AI legislative package",
+          "date": "2026-12-07",
+          "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-sponsors-ai-bills-urgently-needed-respond-evolving-risks",
+          "evidence_strength": "强"
+        },
+        {
+          "name": "U.S. GovInfo — H.R.10538 and S.5493 official bill status",
+          "date": "2026-12-10",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr10538ih",
+          "evidence_strength": "强"
+        },
+        {
+          "name": "UK Parliament — Artificial Superintelligence Bill (Bill 142, 2026–27)",
+          "date": "2026-12-10",
+          "url": "https://bills.parliament.uk/bills/4288",
+          "evidence_strength": "强"
+        }
+      ],
+      "updatedAt": "2026-12-10T00:52:53.735Z"
+    },
     {
       "id": "frontier-regulation:2026-12-03",
       "radarKey": "frontier-regulation",
