@@ -2,8 +2,44 @@
   "schemaVersion": 1,
   "radarKey": "finance-ai-cases",
   "radarTitle": "财经 AI 案例",
-  "updatedAt": "2026-12-09T00:32:08.203Z",
+  "updatedAt": "2026-12-10T00:39:39.849Z",
   "reports": [
+    {
+      "id": "tax-digital-ai:2026-12-10",
+      "radarKey": "finance-ai-cases",
+      "radarTitle": "财经 AI 案例",
+      "reportDate": "2026-12-10",
+      "headline": "【税务数字化】AppZen接入Avalara，把电子发票合规校验嵌入应付账款Agent流程",
+      "conclusion": "",
+      "briefVersion": 2,
+      "currentStatus": null,
+      "items": [
+        {
+          "title": "【税务数字化】AppZen接入Avalara，把电子发票合规校验嵌入应付账款Agent流程",
+          "what": "AppZen于12月9日宣布，Autonomous AP中的E-invoice Agent已集成Avalara E-Invoicing and Live Reporting。新增的是结构化电子发票进入既有应付账款作业链：Avalara先校验当地技术要求，AppZen再核对供应商、买方主体、采购订单和银行主数据，并执行匹配、会计编码、重复检测与异常流转，获批发票继续进入ERP过账。\n\n遇到银行账户不符或重复发票，系统暂停并交人复核；需要确认、接受或拒绝回执的法域，由平台向网络或税局返回响应，相关状态写回发票记录。官方产品页还说明，客户可配置审批门槛、升级与人工覆盖，自动决策连同执行规则、理由和原发票留痕。",
+          "why_it_matters": "值得改变的判断：电子发票接入、税务格式校验、企业交易核验和应付审批开始合并成同一作业流程。税务合规不能只验收“发票已合法收取”，共享团队也不能只验收“订单匹配成功”；接口交接必须覆盖税务状态、业务异常和审批状态，才能避免在两个系统之间人工搬运或漏处理。\n\n对集团的设计建议：选一个已有稳定电子发票网络的实体，验证“收票—合规检查—交易匹配—异常复核—ERP过账”切片。税务团队定义法域要求与凭证条件，共享团队定义业务例外与审批，IT核验状态映射及证据回溯。优先检查银行信息变更、重复收票和网络拒绝后的恢复路径；不要因供应商称为Agent就默认可以自动付款。这里的分工建议是本雷达推导，尚未由该集成的客户生产结果验证。",
+          "evidence": "阶段：厂商正式宣布已集成，并有官方产品页交叉确认；未披露使用该项新集成的具名企业、上线日期、处理规模或独立验收结果。因此归类为产品作业方式变化，不能列为已证实的企业生产标杆。通用客户名单不证明这些企业采用了新集成，宣传性无接触率也不作为效果证据。具体法域、票种、回执支持和ERP权限仍需逐项验收，供应商描述不能替代当地法律与税局认证核验。",
+          "supporting_details": "本次新增机制是将Avalara的合规连接与校验直接嵌入AppZen入站应付流程，并把网络或税局业务状态写回发票记录；区别于既有归档中CoCounsel季度底稿、申报草稿及交易合规路线图。已读取六个雷达完整归档，比较原文URL、事件与核心论点，未发现同一集成事件。",
+          "impact": ""
+        }
+      ],
+      "recommendations": [],
+      "sources": [
+        {
+          "name": "AppZen官方新闻稿（PR Newswire发布）：Avalara电子发票能力接入Autonomous AP",
+          "date": "2026-12-09",
+          "url": "https://www.prnewswire.com/news-releases/appzen-brings-avalara-e-invoicing-capabilities-to-its-autonomous-ap-ai-agents-302961043.html",
+          "evidence_strength": "强"
+        },
+        {
+          "name": "AppZen官方电子发票产品页（未标发布日期；2026-12-10核验）",
+          "date": null,
+          "url": "https://www.appzen.com/e-invoicing",
+          "evidence_strength": "强"
+        }
+      ],
+      "updatedAt": "2026-12-10T00:39:39.849Z"
+    },
     {
       "id": "tax-digital-ai:2026-12-09",
       "radarKey": "finance-ai-cases",
