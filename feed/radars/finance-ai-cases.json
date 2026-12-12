@@ -2,8 +2,64 @@
   "schemaVersion": 1,
   "radarKey": "finance-ai-cases",
   "radarTitle": "财经 AI 案例",
-  "updatedAt": "2026-12-10T00:39:39.849Z",
+  "updatedAt": "2026-12-12T00:13:24.270Z",
   "reports": [
+    {
+      "id": "tax-digital-ai:2026-12-12",
+      "radarKey": "finance-ai-cases",
+      "radarTitle": "财经 AI 案例",
+      "reportDate": "2026-12-12",
+      "headline": "【税务数字化】新加坡切换预提税申报工具；阿联酋明确现金付款VAT抵扣控制",
+      "conclusion": "",
+      "briefVersion": 2,
+      "currentStatus": null,
+      "items": [
+        {
+          "title": "新加坡S45旧批量工具12月12日起停用，迁移涉及待审批草稿和税局API",
+          "what": "IRAS预提税申报页（12月7日更新）明确：S45离线数据录入工具ODE自12月12日起停用，将由新的多表单申报功能替代；12月12—15日仍可逐条使用“File S45 Form”，S45全部数字服务于12月16日02:00至29日08:00暂停，时间均为新加坡时间。未提交及待审批草稿不会迁移到增强版myTax Portal。\n\n12月4日更新的迁移公告还明确，旧API Marketplace于12月22日退役，IRAS API使用方须迁至APEX Cloud；APEX Cloud全部API在12月22日00:00至29日08:00停用。本次是生效窗口补漏，并非把旧公告写成今日新发布。",
+          "why_it_matters": "对集团的直接影响是申报通道、待办状态与接口可用时间同时变化。建议优先核查新加坡预提税待报记录、待审批草稿及旧ODE依赖，保留离线明细和审批证据，逐条确认提交回执；新批量功能和API迁移须单独验收，不能把旧模板、脚本或Agent默认视为可继续运行。若使用税局API，迁移责任应落实到接口所有人；自动任务还需识别维护窗口并阻止重复提交。以上是据公告提出的系统准备建议。",
+          "evidence": "这是税局已公布的操作切换安排，不是税率变化或普遍延期。没有通过登录测试验证新多表单功能、APEX接入或企业实际迁移状态。申报页部分旧操作说明仍保留ODE，应以页首带日期的切换提示为准。公告另明确12月到期预提税的GIRO扣款提前至12月18日，需由当地税务与资金人员核对适用安排。",
+          "supporting_details": "适用对象为使用S45的付款人、代报机构，以及实际连接IRAS API的系统。受影响的是批量申报、审批待办、申报适配器与定时任务；不能推断集团当前一定使用旧ODE或旧API Marketplace。",
+          "impact": ""
+        },
+        {
+          "title": "阿联酋公布现金付款VAT抵扣双门槛，2027年起须关联支付证据与供货记录",
+          "what": "阿联酋财政部12月9日公布2026年第256号部长决定，原文签发于11月25日，适用于供货日期在2027年1月1日及以后的交易。决定规定现金支付或拟现金支付的进项税抵扣门槛：每项供货10万迪拉姆，连续12个月相关供货合计100万迪拉姆；禁止为规避门槛拆分供货、发票或付款。\n\n“现金”还包括无法通过持牌金融机构核实对价转移的其他支付方式，纳税人须在税局要求时提供支付方式证据。财政部明确，这项规则限制的是VAT进项税抵扣，并不禁止商业交易使用现金。",
+          "why_it_matters": "对阿联酋VAT主体，抵扣控制需要连通采购、应付、付款和税务数据，不能只检查发票是否有效。建议在2027年规则版本中识别供货日期、实际或拟用支付方式、付款证据及连续12个月累计值，并将拆单疑点交专业人员复核；不要仅按单张发票或单笔付款判断。AI可辅助归集证据和解释异常，金额累计与抵扣规则应由确定性组件执行，最终处理由当地税务人员确认。",
+          "evidence": "依据为财政部决定原文及官方解释，属于已公布的未来适用规则，非产品演示。原文未在本次核验材料中详列混合付款、累计超限后的逐笔调整和其他边界处理，不能自行推定计算细则；也没有集团现金交易规模或系统现状证据。",
+          "supporting_details": "本次入选理由是新增支付方式、滚动累计和证据控制要求，足以改变VAT抵扣校验条件；不将其描述为税务Agent生产案例。",
+          "impact": ""
+        }
+      ],
+      "recommendations": [],
+      "sources": [
+        {
+          "name": "IRAS｜How to file WHT（页面最后更新日）",
+          "date": "2026-12-07",
+          "url": "https://www.iras.gov.sg/taxes/withholding-tax/withholding-tax-filing/how-to-file/",
+          "evidence_strength": "强"
+        },
+        {
+          "name": "IRAS｜Service Downtime for myTax Portal Enhancement（页面最后更新日）",
+          "date": "2026-12-04",
+          "url": "https://www.iras.gov.sg/digital-services/others/service-downtime-for-mytax-portal-enhancement",
+          "evidence_strength": "强"
+        },
+        {
+          "name": "阿联酋财政部｜现金付款进项税抵扣门槛官方公告",
+          "date": "2026-12-09",
+          "url": "https://mof.gov.ae/en/news/ministry-of-finance-issues-decision-setting-out-financial-threshold-and-controls-governing-input-tax-recovery-for-cash-payments/",
+          "evidence_strength": "强"
+        },
+        {
+          "name": "阿联酋财政部｜Ministerial Decision No. 256 of 2026（签发日；适用日期2027-01-01）",
+          "date": "2026-11-25",
+          "url": "https://mof.gov.ae/wp-content/uploads/2026/12/Ministerial-Decision-No.-256-of-2026-On-the-Financial-Threshold-and-Controls-Relating-to-Disallowance-of-Input-Tax-Recovery-Where-the-Consideration-is-Paid-or-Intended-to-be-Paid-in-Cash-en.pdf",
+          "evidence_strength": "强"
+        }
+      ],
+      "updatedAt": "2026-12-12T00:13:24.270Z"
+    },
     {
       "id": "tax-digital-ai:2026-12-10",
       "radarKey": "finance-ai-cases",
