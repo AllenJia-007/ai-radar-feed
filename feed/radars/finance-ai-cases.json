@@ -2,8 +2,50 @@
   "schemaVersion": 1,
   "radarKey": "finance-ai-cases",
   "radarTitle": "财经 AI 案例",
-  "updatedAt": "2026-12-12T00:13:24.270Z",
+  "updatedAt": "2026-12-13T00:13:12.667Z",
   "reports": [
+    {
+      "id": "tax-digital-ai:2026-12-13",
+      "radarKey": "finance-ai-cases",
+      "radarTitle": "财经 AI 案例",
+      "reportDate": "2026-12-13",
+      "headline": "【税务数字化】欧盟DAC改革达成政治协议：Pillar Two集团报告减负须逐项判断，尚未生效",
+      "conclusion": "",
+      "briefVersion": 2,
+      "currentStatus": null,
+      "items": [
+        {
+          "title": "【税务数字化】欧盟DAC改革达成政治协议：Pillar Two集团报告减负须逐项判断，尚未生效",
+          "what": "欧盟理事会与欧委会12月11日公告，ECOFIN已就税务行政合作指令（DAC）重订达成一般立场。它整合DAC1—DAC9，并拟减少跨国集团重复报送；这是政治协议，仍待欧洲议会提出意见和理事会正式通过。\n\n对集团最直接的两处变化：一是拟自2029年起、至2035年1月1日前，对满足条件的跨境安排提供DAC6报告排除。12月8日妥协文本第3条第19项要求安排的每一参与方均属于相关Pillar Two/GloBE适用集团；若参与方最终母公司所在法域获Side-by-Side安全港地位，还附加该参与方所在地已实施合格境内最低补足税的条件，不能仅凭“本集团适用Pillar Two”就停止报告。\n\n二是拟自2030年起简化国别报告与Pillar Two通知。文本第16条允许在满足指定本地实体等条件时，由成员国内一个集团实体代表该国其他成员实体完成相应通知；这不是把全球所有实体的实体申报合并成一张表。理事会另确认将建设数字化自动税号核验工具。",
+          "why_it_matters": "本次值得改变的是中长期报送架构判断：集团需要统一管理参与方、集团归属、法域资格、报告年度和指定报送主体，才能准确应用豁免与合并通知。若按各国、各税种分别复制一套实体清单，后续规则变化仍会造成重复维护，减负也难兑现。\n\n对集团税务数字化的设计建议：在义务台账中保留现行规则，将新安排登记为“待正式通过及当地转化”的未来版本；把豁免资格与来源证据作为独立字段，先评估规则变更影响，不改动当前申报执行。AI可辅助解析新旧条款、匹配受影响实体和准备审阅清单，确定性规则负责日期与资格校验，税务专家批准适用结论。该建议来自法规机制分析，不是企业Agent生产案例。",
+          "evidence": "法律状态：尚未正式通过、生效或完成成员国转化。欧委会预计欧洲议会于2027年上半年提出意见，之后理事会才可正式通过；2029、2030等均为当前妥协方案的分阶段适用安排。税号核验工具的可接入接口、企业接入条件及实际可用性未在本次材料中得到验证，不能视为已上线服务，也不能据此下线当前DAC6控制。",
+          "supporting_details": "本次以理事会公告、欧委会解释及理事会ST 16947/1/26 REV 1妥协文本交叉核对。已读取六个雷达完整归档，比对原文URL、事件与核心论点，未发现本次DAC重订政治协议已收录。",
+          "impact": ""
+        }
+      ],
+      "recommendations": [],
+      "sources": [
+        {
+          "name": "欧盟理事会｜Taxation: Council agrees to strengthen and simplify tax cooperation",
+          "date": "2026-12-11",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/taxation-council-agrees-to-strengthen-and-simplify-tax-cooperation-between-eu-member-states/",
+          "evidence_strength": "强"
+        },
+        {
+          "name": "欧委会税务与海关总司｜Council agreement on DAC recast",
+          "date": "2026-12-11",
+          "url": "https://taxation-customs.ec.europa.eu/news/commission-welcomes-council-agreement-recast-directive-administrative-cooperation-dac-2026-12-11_en",
+          "evidence_strength": "强"
+        },
+        {
+          "name": "欧盟理事会｜ST 16947/1/26 REV 1，DAC妥协文本，第3、16、55条",
+          "date": "2026-12-08",
+          "url": "https://data.consilium.europa.eu/doc/document/ST-16947-2026-REV-1/en/pdf",
+          "evidence_strength": "强"
+        }
+      ],
+      "updatedAt": "2026-12-13T00:13:12.667Z"
+    },
     {
       "id": "tax-digital-ai:2026-12-12",
       "radarKey": "finance-ai-cases",
