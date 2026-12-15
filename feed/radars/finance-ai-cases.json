@@ -2,8 +2,38 @@
   "schemaVersion": 1,
   "radarKey": "finance-ai-cases",
   "radarTitle": "财经 AI 案例",
-  "updatedAt": "2026-12-15T00:14:43Z",
+  "updatedAt": "2026-12-15T00:17:16.739Z",
   "reports": [
+    {
+      "id": "finance-ai-cases:2026-12-15",
+      "radarKey": "finance-ai-cases",
+      "radarTitle": "财经 AI 案例",
+      "reportDate": "2026-12-15",
+      "headline": "中能建海外投资巴西公司让发票 Agent 检查、纠正并过账进项发票",
+      "conclusion": "",
+      "briefVersion": 2,
+      "currentStatus": null,
+      "items": [
+        {
+          "title": "中能建海外投资巴西公司让发票 Agent 检查、纠正并过账进项发票",
+          "what": "SAP 12月14日披露，中能建海外投资巴西公司（CEEC Brazil）已在覆盖七个法人实体的 SAP Cloud ERP 中上线 Exed Inbound Invoice Agent。Agent 不只是提取或提示信息，而是按巴西税改规则检查、纠正并直接过账进项电子发票；财务、税务和采购专家在实施阶段逐步测试流程、质疑方案并参与调整，人工目前可确认保留的是流程定义与上线验证。该系统已于8月3日投产，因而属于流程嵌入型、带任务委托特征的早期生产案例，而非功能演示。",
+          "why_it_matters": "这项新增证据把财经 Agent 的现实边界推进到交易写入：AI已能在企业资源计划系统内处理受规则约束的发票校验、纠错和过账，而不是停留在问答或生成草稿。它说明标准化、结构化且规则密集的进项发票流程可以由 Agent 承担连续执行，但目前只证明了单一企业和实施伙伴方案，不能据此外推为自动过账已普遍成熟。",
+          "evidence": "部署本身早在两个月前已由实施伙伴对外提及；本次入选依据是 SAP 12月14日客户故事首次补充了“检查、纠正并过账”的具体任务，以及财税采购人员逐步测试和定型流程的人机分工。当前证据为厂商客户故事并含客户财务负责人引述，确认实际环境已上线；但没有独立审计或实测效果数据，也未披露上线后的审批阈值、异常复核、权限边界和回退责任，因此不能写成无人监管的全自动应付或税务处理。",
+          "supporting_details": "CEEC Brazil 此前的采购请求依赖 ERP 外部工具，审批控制不足，税务对账也因巴西税制变化而复杂。新系统把发票 Agent 嵌入统一 ERP；SAP 同时把更广泛的财务与税务自动化描述为后续扩展方向，现有证据只支持进项发票 Agent 已投产。",
+          "impact": ""
+        }
+      ],
+      "recommendations": [],
+      "sources": [
+        {
+          "name": "SAP News Center｜CEEC Moves to SAP Cloud ERP and Becomes Brazil’s First SAP GROW Fast Customer",
+          "date": "2026-12-14",
+          "url": "https://news.sap.com/2026/12/ceec-moves-to-sap-cloud-erp-sap-grow-fast/",
+          "evidence_strength": "中"
+        }
+      ],
+      "updatedAt": "2026-12-15T00:17:16.739Z"
+    },
     {
       "id": "tax-digital-ai:2026-12-15",
       "radarKey": "finance-ai-cases",
