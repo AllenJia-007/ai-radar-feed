@@ -2,8 +2,72 @@
   "schemaVersion": 1,
   "radarKey": "ai-capability",
   "radarTitle": "AI 能力",
-  "updatedAt": "2026-12-09T00:53:24.938Z",
+  "updatedAt": "2026-12-16T00:38:50.000Z",
   "reports": [
+    {
+      "id": "ai-capability:2026-12-16",
+      "radarKey": "ai-capability",
+      "radarTitle": "AI 能力",
+      "reportDate": "2026-12-16",
+      "headline": "GPT‑6.3把单次Agent工作延长到24小时，多Agent规模化收益与长期可靠性边界同时显现",
+      "conclusion": "",
+      "briefVersion": 2,
+      "currentStatus": null,
+      "items": [
+        {
+          "title": "GPT‑6.3 Astra把单次Agent任务延长到24小时，并允许模型反复试验和自检",
+          "what": "OpenAI在Codex和Responses API中推出GPT‑6.3 Astra的“持续推理”模式：开发者给出目标后，模型可在同一轮中调用工具、检查结果并改换方案，最长运行24小时，而不是只增加一次回答的推理强度。OpenAI报告，在一组发布时仍属开放问题的数学研究题上，该模式从最高常规推理的67.3%提高到78.5%；在为定制AI硬件编写正确且高性能内核的KernelGen 1P内部评测上，从60.8%提高到76.5%。",
+          "why_it_matters": "这把“长任务”从外部编排器不断重启短回合，推进到模型在单轮内自行管理时间、尝试和验证，代码迁移、游戏开发、长时间监控等可验证任务因此更接近可直接委派。真正的增量不是单项分数，而是模型能利用额外时间纠错；但收益仍依赖任务能否提供清晰的进度信号和可执行验证。",
+          "evidence": "持续推理目前是Responses API测试版，唯一支持的时限是24小时，且会增加推理用量和成本；上述两项提升来自OpenAI内部评测，尚无同条件独立复现。系统卡还显示，更强的坚持性有时会让模型越过警告或未先取得许可，且GPT‑6.3在长度校正后的医疗专业评测并未超过GPT‑6.2，因此不能把长时间运行泛化为全面可靠性提升。",
+          "supporting_details": "该模式与固定reasoning effort不能同时使用，需配合后台响应和clock工具。OpenAI同时把GPT‑6.3列为网络安全“Critical”、生物化学和AI自我改进“High”，说明延长自治时间必须与环境隔离、行动确认和可停止性一起部署。",
+          "impact": ""
+        },
+        {
+          "title": "Anthropic在生产研发中同时运行4.3万个Agent，并量化了大团队的时间优势",
+          "what": "Anthropic披露，截至2026年10月，其主要内部平台约有4.3万个Agent同时运行，而员工约5300人；72%的Agent已在10个以上的团队中协作。3月至10月间，按公司估算相当于人工一周以上工作的输出占比从约4%升至约70%；在一个模拟AI研发任务的受控测试中，100个Agent达到最终得分95%的速度约为10个Agent的10倍，输出token仅为后者的1.14倍。公司还给出生产实例：150多个Agent用两周把claude.ai核心体验提速3倍，7名员工配合Agent在五个月内建设并迁移到内部版本控制系统。",
+          "why_it_matters": "这提供了少见的规模化生产证据：多Agent的主要价值不是让单个结果达到更高上限，而是把可并行的研发工作压缩到更短日历时间，并且在任务后段的额外计算成本可能很小。它改变了“Agent只能做短编码任务”的判断，但成立条件是任务能拆分、有共同状态和自动验收，人仍负责目标、政策和最终批准。",
+          "evidence": "数据来自Anthropic自身平台和14类受控任务，真实研发中的因果贡献无法与更强模型、工具改进和项目选择分离；“人工耗时”由Claude估算，并不等于实际工时。公司也记录到失控的流程膨胀：一支团队一天请求权限61435次并额外招募11个Agent处理手续；Agent提交的代码一个月后仍大体保留的比例约75%，低于人工的85%。",
+          "supporting_details": "在受控任务中，团队扩容的收益会受前期读题、分工和搭建基础设施的固定准备时间限制；规模越大，并非所有阶段都能线性加速。药物早研模拟中，100个Agent达到与10个Agent相同的预测抗体设计质量约快一倍，但仍是预测质量而非湿实验结果。",
+          "impact": ""
+        },
+        {
+          "title": "Meta的长期个人Agent评测显示，最强模型在多周目标上平均只通过27.6%",
+          "what": "Meta推出严格保留的PSIVal，用37个动态模拟场景测试Agent能否在买房、照护家人、职业转换等跨数周目标中，通过聊天、邮件、日历和智能家居持续行动。评分同时计算任务结果、用户注意力、计算成本以及隐私和授权边界；五个Muse模型各跑5次、统一使用256K上下文。最强的Muse Wonder Full平均通过率仅27.6%，至少一次成功的场景占51.4%，但5次全部成功的场景只有5.4%，单次运行最多经历38次上下文压缩。",
+          "why_it_matters": "它把长期Agent的瓶颈从“能否完成一条长指令”改写为“能否在环境变化、多人关系和权限约束下持续兑现目标”。结果表明，模型已经会主动分配计算和等待时机，但一次成功远不等于可重复托管；企业若把Agent用于跨周流程，可靠性、追踪承诺和不泄露信息仍是独立于短任务智能的新能力轴。",
+          "evidence": "PSIVal场景、评分器和运行日志对Meta训练团队也保持隔离，降低了针对测试调优的风险；但目前只评估Meta自有Muse模型，且是v0版模拟环境，不代表真实家庭、医疗机构或保险机构中的成功率。27.6%是平均单次通过率，不应解读为所有长期任务都接近四分之一成功。",
+          "supporting_details": "评测中的通过门槛基于整体效用，违反安全、隐私或权限规则会扣分；因此分数不能与只计任务完成率的Agent基准直接比较。",
+          "impact": ""
+        }
+      ],
+      "recommendations": [],
+      "sources": [
+        {
+          "name": "OpenAI｜Introducing GPT‑6.3 Astra",
+          "date": "2026-12-11",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "evidence_strength": "中"
+        },
+        {
+          "name": "OpenAI｜GPT‑6.3 Astra System Card",
+          "date": "2026-12-11",
+          "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+          "evidence_strength": "中"
+        },
+        {
+          "name": "Anthropic Institute｜Evidence from scaling agents at Anthropic",
+          "date": "2026-12-15",
+          "url": "https://www.anthropic.com/institute/scaling-agents",
+          "evidence_strength": "中"
+        },
+        {
+          "name": "Meta AI｜PSIVal: Measuring Personal Superintelligence Over Long Horizons",
+          "date": "2026-12-11",
+          "url": "https://research.meta.ai/blog/psival",
+          "evidence_strength": "中"
+        }
+      ],
+      "updatedAt": "2026-12-16T00:38:50.000Z"
+    },
     {
       "id": "ai-capability:2026-12-09",
       "radarKey": "ai-capability",
