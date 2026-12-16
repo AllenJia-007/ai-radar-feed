@@ -2,8 +2,44 @@
   "schemaVersion": 1,
   "radarKey": "ai-key-people",
   "radarTitle": "AI 关键人物观点",
-  "updatedAt": "2026-12-02T00:43:04.798Z",
+  "updatedAt": "2026-12-16T00:38:50.000Z",
   "reports": [
+    {
+      "id": "ai-key-people:2026-12-16",
+      "radarKey": "ai-key-people",
+      "radarTitle": "AI 关键人物观点",
+      "reportDate": "2026-12-16",
+      "headline": "Dario Amodei把AI灾难风险从总概率改写为逐阶段放行判断",
+      "conclusion": "",
+      "briefVersion": 2,
+      "currentStatus": null,
+      "items": [
+        {
+          "title": "Dario Amodei把AI灾难风险从总概率改写为逐阶段放行判断",
+          "what": "Dario Amodei在12月13日播出的《60 Minutes》完整访谈中，明确不同意Anthropic研究负责人此前提出的“未来十年AI导致人类灭绝概率高于10%”这一表述：他认为概率不是合适的决策框架，真实问题是一连串由公司和行业作出的研发与部署选择，每一步都应当被判断为接近零灾难风险后才继续。他把模型比作通过数据“长出来”的植物而非可逐项排错的桥梁，并因此主张给前沿进展设置能让人类看清、追踪和理解的速度限制。",
+          "why_it_matters": "这不是简单下调一个风险数字，而是把“十年累计概率”转换为可执行的逐阶段准入逻辑：评估对象从遥远终局转向下一次训练、内部使用或发布决定。它修正了把Anthropic内部高风险估计视为公司统一概率判断的认识，也解释了Amodei为何同时推动能力进展和阶段性减速。",
+          "evidence": "这是Amodei的个人判断和治理框架，不是由统计模型或实验推导出的风险估计；“接近零”尚未被定义为可审计阈值，也没有说明当评测不完备时如何证明。其关于不可预测性和减速的总体立场此前已多次表达，本次真正新增的是公开否定10%概率框架并改用逐步决策标准。",
+          "supporting_details": "该观点与Anthropic近期推迟部分训练、提出前沿速度限制的战略动作一致，但访谈本身并未形成法律或跨公司协议。",
+          "impact": ""
+        }
+      ],
+      "recommendations": [],
+      "sources": [
+        {
+          "name": "CBS News / 60 Minutes｜Dario Amodei访谈完整文字稿",
+          "date": "2026-12-13",
+          "url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+          "evidence_strength": "强"
+        },
+        {
+          "name": "CBS News｜Amodei称概率不是合适的风险框架",
+          "date": "2026-12-13",
+          "url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-says-ai-extinction-risk-is-much-lower-than-10-percent-60-minutes/",
+          "evidence_strength": "强"
+        }
+      ],
+      "updatedAt": "2026-12-16T00:38:50.000Z"
+    },
     {
       "id": "ai-key-people:2026-12-02",
       "radarKey": "ai-key-people",
