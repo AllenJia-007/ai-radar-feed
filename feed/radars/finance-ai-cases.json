@@ -2,8 +2,44 @@
   "schemaVersion": 1,
   "radarKey": "finance-ai-cases",
   "radarTitle": "财经 AI 案例",
-  "updatedAt": "2026-12-16T00:13:43Z",
+  "updatedAt": "2026-12-16T00:16:50.487Z",
   "reports": [
+    {
+      "id": "finance-ai-cases:2026-12-16",
+      "radarKey": "finance-ai-cases",
+      "radarTitle": "财经 AI 案例",
+      "reportDate": "2026-12-16",
+      "headline": "Graphite Financial让月结Agent先做对账和应计，会计师审阅后才入账",
+      "conclusion": "",
+      "briefVersion": 2,
+      "currentStatus": null,
+      "items": [
+        {
+          "title": "Graphite Financial让月结Agent先做对账和应计，会计师审阅后才入账",
+          "what": "美国外包财务与会计服务机构 Graphite Financial 已把 Ramp Stack 嵌入客户月结：团队先把月结清单、会计方法和客户特定规则写成可复用 Skill，Agent 再从客户现有系统取数，完成对账、应计、复核包、报告及日记账分录的首轮准备，单月已覆盖197套客户账簿。会计师继续维护作业手册、针对各客户调整规则、调查系统标出的异常并判断结果是否合理；所有分录都必须由会计师查看来源和工作底稿、复核批准后才能入账。",
+          "why_it_matters": "这是任务委托/Agent型的早期生产案例：AI不只是回答会计问题，而是沿月结清单完成多类作业的第一轮执行；更关键的是，Graphite把个人会计师的方法沉淀成全机构可复用、可按客户调整的作业 Skill。它显示Agent可以在异构客户账簿上扩大标准方法的覆盖面，但专业判断和入账权仍明确留在人手中，不能解读为无人月结。",
+          "evidence": "Ramp近期客户故事新增披露了实际任务范围、跨客户账簿的使用规模和逐笔人工批准机制；页面未显示具体发布日期，公开索引在12月上旬出现，因此本次按近7天新增流程证据补录，不把它写成新近上线事件。Graphite自身9月30日说明，其团队负责配置、指挥、复核和批准Stack产出，并确认当时正向使用QuickBooks Online的客户推广。现有数字来自厂商与客户口径，未见独立审计；Skill库仍在扩充，其他总账平台尚处后续推广阶段。",
+          "supporting_details": "Ramp材料显示，团队从熟悉的月结清单起步，把工资和收入对账等方法转成共享Skill；系统能沿用上月工作底稿并结合新源数据生成本月工作，同时保留来源和处理过程供会计师检查。Graphite称平台已通过其内部技术与安全审查，客户数据不用于训练公开或基础模型。",
+          "impact": ""
+        }
+      ],
+      "recommendations": [],
+      "sources": [
+        {
+          "name": "Ramp｜The accounting team that makes its best methods reusable across its hundreds of accountants with Ramp Stack",
+          "date": "2026-12（页面未标注具体日期）",
+          "url": "https://ramp.com/customers/graphite",
+          "evidence_strength": "中"
+        },
+        {
+          "name": "Graphite Financial｜How Graphite Uses Ramp Stack to Support Your Account",
+          "date": "2026-09-30",
+          "url": "https://www.graphitefinancial.com/en/knowledge-base/how-graphite-uses-ramp-stack-to-support-your-account",
+          "evidence_strength": "强"
+        }
+      ],
+      "updatedAt": "2026-12-16T00:16:50.487Z"
+    },
     {
       "id": "tax-digital-ai:2026-12-16",
       "radarKey": "finance-ai-cases",
