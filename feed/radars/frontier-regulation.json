@@ -2,8 +2,62 @@
   "schemaVersion": 1,
   "radarKey": "frontier-regulation",
   "radarTitle": "前沿 AI 监管",
-  "updatedAt": "2026-12-10T00:52:53.735Z",
+  "updatedAt": "2026-12-17T00:51:15.231Z",
   "reports": [
+    {
+      "id": "frontier-regulation:2026-12-17",
+      "radarKey": "frontier-regulation",
+      "radarTitle": "前沿 AI 监管",
+      "reportDate": "2026-12-17",
+      "headline": "Anthropic把显著更强的训练和部署纳入逐次风险审批，并上调自动化研发风险",
+      "conclusion": "",
+      "briefVersion": 2,
+      "currentStatus": "Anthropic：这是公司Responsible Scaling Policy体系下的自愿放行程序，不是法律义务；当前要求每次显著更强的训练运行或部署须经Responsible Scaling Officer批准，但公开材料未显示“无法确定”的风险评级会自动触发停训或下线。美国：Ban Artificial Superintelligence Act的H.R.10538仍停留在众议院监督与政府改革委员会，S.5493仍停留在参议院商务、科学与交通委员会，无修订、听证或表决。英国：Artificial Superintelligence Bill（Bill 142，2026—27）仍处二读前；新提出的Artificial Superintelligence (International Coordination) Bill（Bill 197，2026—27）于12月15日完成一读，文本尚未印发，二读排期为2027年2月5日，目前不产生训练或部署义务。",
+      "items": [
+        {
+          "title": "Anthropic把显著更强的训练和部署纳入逐次风险审批，并上调自动化研发风险",
+          "what": "Anthropic于12月10日更新正式风险报告，把自动化AI研发造成灾难性风险的判断从“低”上调为“无法确定”：公司已不能有把握认定风险仍低，但认为评为“中”或“高”也证据不足；对齐失控风险仍评为“低”，但较8月上升。与此前一次性的预训练延迟不同，公司同时披露一项持续放行机制：Model 7在强化学习阶段和内部部署前均编制风险评估，未来前沿模型还要在预训练和外部部署前增加评估；每次显著更强的训练运行或部署，目前都必须获得Responsible Scaling Officer批准才能继续。12月15日路线图更新进一步承认，自动化研发阈值对应的五项准备目标已完成四项，安全监控子目标完成，但对齐子目标仍只部分完成。",
+          "why_it_matters": "这把Anthropic的安全减速从“下一次预训练推迟到1月”推进为可重复的训练—内部部署—外部发布门禁：风险证据和指定责任人的批准开始决定显著能力升级能否继续。更关键的是，公司在尚未实现完全自动化AI研发时，已承认无法继续把相关灾难风险稳定评为低，说明内部模型用于改进后继模型已进入需要逐阶段放行的区间。",
+          "evidence": "这是Anthropic正式披露并正在实施的公司自愿程序，不是监管机关命令，也没有公开的独立审计结论。风险评级“无法确定”本身并不等于已触发自动停训；Anthropic明确称尚未完全自动化AI研发，较小规模研发、实验性预训练和既有基础模型的后训练没有暂停，14天等待期仍处试验阶段且未用于本次报告所涉模型。公开材料也未给出审批被拒、模型下线或外部部署取消的实例。",
+          "supporting_details": "Anthropic称部分内部模型已经能够端到端提出可直接用于生产的改进；其对风险上调的主要解释之一是，前沿开发者目前仍缺乏足以抵御最高能力、资源最充足攻击者窃取模型权重或关键资产的安全水平。下一次前沿模型预训练推迟及14天等待期已在12月3日报告归档，本条只记录新增的风险评级和持续审批门禁。",
+          "impact": ""
+        }
+      ],
+      "recommendations": [],
+      "sources": [
+        {
+          "name": "Anthropic — Updating the alignment and AI R&D risk assessments from our August Risk Report",
+          "date": "2026-12-10",
+          "url": "https://www.anthropic.com/news/risk-report-updates",
+          "evidence_strength": "强"
+        },
+        {
+          "name": "Anthropic — Frontier Safety Roadmap",
+          "date": "2026-12-15",
+          "url": "https://www.anthropic.com/responsible-scaling-policy/roadmap",
+          "evidence_strength": "强"
+        },
+        {
+          "name": "UK Parliament Hansard — Artificial Superintelligence (International Coordination) Bill first reading",
+          "date": "2026-12-15",
+          "url": "https://hansard.parliament.uk/Commons/2026-12-15/debates/E42221E4-5A5B-47F6-8A27-6709DACC0690/BillsPresented",
+          "evidence_strength": "强"
+        },
+        {
+          "name": "U.S. GovInfo — H.R.10538 official bill status",
+          "date": "2026-12-17",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr10538ih",
+          "evidence_strength": "强"
+        },
+        {
+          "name": "U.S. GovInfo — S.5493 official bill status",
+          "date": "2026-12-17",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119s5493is",
+          "evidence_strength": "强"
+        }
+      ],
+      "updatedAt": "2026-12-17T00:51:15.231Z"
+    },
     {
       "id": "frontier-regulation:2026-12-10",
       "radarKey": "frontier-regulation",
