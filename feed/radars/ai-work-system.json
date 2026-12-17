@@ -2,8 +2,78 @@
   "schemaVersion": 1,
   "radarKey": "ai-work-system",
   "radarTitle": "AI 工作系统",
-  "updatedAt": "2026-12-10T00:14:12.412Z",
+  "updatedAt": "2026-12-17T00:19:45.638Z",
   "reports": [
+    {
+      "id": "ai-work-system:2026-12-17",
+      "radarKey": "ai-work-system",
+      "radarTitle": "AI 工作系统",
+      "reportDate": "2026-12-17",
+      "headline": "Claude开始主动接活，ChatGPT dot拥有邮箱，WorkBuddy把流程转成共享Agent",
+      "conclusion": "",
+      "briefVersion": 2,
+      "currentStatus": null,
+      "items": [
+        {
+          "title": "Claude Duet开始主动检查工作线索并持续推进任务",
+          "what": "Anthropic于12月10日将Claude Duet移出研究预览，并于12月17日在Team方案中默认开启（团队所有者可提前开启或保持关闭）。用户可以把“定期查看已连接的邮箱和日历、生成晨报、识别需要跟进的事项并继续处理”整体委派给它；Duet以持续对话和任务列表保存状态，使用独立云端电脑与浏览器，即使应用关闭也能继续工作，并复用Claude账户中的记忆、Skills和连接器。产品平台负责持久运行、连接器、任务状态和重要操作前的审批卡片；团队所有者控制是否启用，业务使用者提供优先级与长期规则，并在发送邮件、付款、人机验证或异常页面等节点接管。",
+          "why_it_matters": "这把工作入口从“人发现事情后再提问”推进到“Agent按周期读取上下文、主动提出并续接工作”。真正新增的不是晨报功能，而是跨会话的任务发现、后台执行和异常回交被组合成一个可管理工作角色；若连接器、规则和审批边界配置得当，使用者可把例行扫描与准备工作长期交出去，只在决策点参与。",
+          "evidence": "目前已面向Pro、Max、Ultra和Team方案开放，无候补名单，覆盖iOS、Android、Mac和网页，但不含欧洲经济区、英国和瑞士；企业版仍不是普遍可用范围。后台检查是周期性的而非实时监听，且计入周用量，达到限额后晨报和检查会暂停；网页与邮件中的提示注入仍可能误导系统，因此重要动作仍需审批，厂商也未提供跨客户的规模化生产效果数据。",
+          "supporting_details": "官方说明Duet会在需要决定时给出建议与“仅允许一次”等审批选项，也可设置长期规则；密码在设备侧独立表单输入，人机验证会要求用户接管。暂停后台工作不会删除连接器与账户记忆。",
+          "impact": ""
+        },
+        {
+          "title": "ChatGPT dot用独立邮箱从邮件线程接单并对外跟进",
+          "what": "OpenAI于12月15日把dot邮箱滚动扩展到ChatGPT Plus；Pro和Business已于12月8日开始获得该能力。dot可拥有独立邮箱地址，用户无需把整个收件箱连接给ChatGPT，就能转发邮件或附件、把dot抄送进协作线程并下达任务；在Plus、Pro和Business中，它还能从自己的地址联系外部人员、读取回复并持续比较报价或协调时间，形成跨人的异步任务循环。平台层提供Agent身份、邮箱收发、任务与记忆衔接、发件记录和“只有所有者能下指令”的身份校验；业务使用者定义联系人、任务目标和预先批准的内容，默认被抄送，并在措辞、收件人或异常回复上复核。",
+          "why_it_matters": "邮件既是大量组织工作的入口，也是人与外部伙伴协作的通用协议。dot获得可持续收发的身份后，Agent不再只替用户写一封邮件，而能在多人线程中承担询价、追踪和汇总等有等待时间的工作；这意味着Agent产品开始把“身份、通信通道、任务状态和授权”封装成可委派角色，而不是一次性聊天工具。",
+          "evidence": "Plus仍为滚动开放；Enterprise处于预览且邮箱默认关闭，管理员必须启用，dot只能接收所有者来信并回复被列入收件人或抄送的人。邮箱不适用于团队dot、已归档dot或仅在本机运行的dot；只有账户所有者能发出指令，企业自定义域还须通过SPF、DMARC和DKIM校验。系统可能误解请求或过早回复，“已发送”只表示邮件服务已接收，不代表送达或已读，因此敏感外联仍需明确要求先起草后发送。",
+          "supporting_details": "如果用户已批准具体内容和收件人，dot可不再重复询问便发送；默认会把所有者抄送。外部人员可以回复dot，但不能据此改变任务指令。",
+          "impact": ""
+        },
+        {
+          "title": "WorkBuddy用开发专家把本地流程、Skill和MCP发布为团队共享Agent",
+          "what": "腾讯云12月15日发布实践指南，说明业务人员或开发人员可在WorkBuddy中唤起“ADP智能体开发专家”，通过多轮对话把现有业务流程、本地Skill和自定义MCP连接器整理为腾讯云智能体开发平台（ADP）的云端Agent。该专家先在本地完成流程拆解、资产盘点、主从Agent分工、提示词、工作流拓扑预检和评测集草稿，再调度应用构建、知识库、技能管理、应用评测和对话分析五类专项能力，经过云端草稿、自动评测、发布前二次确认后供团队复用。平台团队提供工作空间、凭据隔离、知识与工具注册、评测、版本和发布通道；领域团队负责规则、文档、流程与样例，审阅差异、诊断线上问题并决定是否发布。",
+          "why_it_matters": "可委派任务从“运行一个既有Agent”上移到“把领域工作方法生产成Agent”。关键架构变化是把本地资产发现、离线预检、云端配置、评测和发布串成有状态的开发流程，并在存量修改时强制先读最新配置、展示变更、分轮确认；这为平台团队统一运行底座与领域团队维护专业内容提供了较清晰的接口。",
+          "evidence": "这是一份官方产品实践文档，验证的是可操作的产品流程，不是具名客户的大规模生产结果。离线梳理无需密钥，但创建或修改云端Agent、上传知识、运行评测和分析线上对话需要已开通ADP并使用工具密钥；密钥通过本机127.0.0.1临时页面录入并存入系统安全存储。该专家不能代办删除应用、配置长期记忆、第三方发布渠道或回滚历史，也不能直接操控客户端界面；开发草稿与线上版本分离，应用发布和知识生效都完成后团队成员才会看到更新。",
+          "supporting_details": "本地技能会被区分为可直接复用、需改造适配和需新建开发三类；复杂工作流先在本地校验连线与拓扑，再推送云端。若要把配置纳入Git、多环境发布和云管控，官方另提供基于ADP CLI和声明式配置文件的连接器路径。",
+          "impact": ""
+        }
+      ],
+      "recommendations": [],
+      "sources": [
+        {
+          "name": "Anthropic｜Claude Duet is out of research preview",
+          "date": "2026-12-10",
+          "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+          "evidence_strength": "强"
+        },
+        {
+          "name": "Anthropic Help Center｜Get started with Claude Duet",
+          "date": "2026-12-10",
+          "url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+          "evidence_strength": "强"
+        },
+        {
+          "name": "OpenAI Help Center｜ChatGPT release notes",
+          "date": "2026-12-15",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "evidence_strength": "强"
+        },
+        {
+          "name": "OpenAI Help Center｜Set up and use your dot’s email",
+          "date": "2026-12-15",
+          "url": "https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email",
+          "evidence_strength": "强"
+        },
+        {
+          "name": "腾讯云｜通过 WorkBuddy 专家开发 ADP 智能体",
+          "date": "2026-12-15",
+          "url": "https://cloud.tencent.com/document/product/1759/142310",
+          "evidence_strength": "强"
+        }
+      ],
+      "updatedAt": "2026-12-17T00:19:45.638Z"
+    },
     {
       "id": "ai-work-system:2026-12-10",
       "radarKey": "ai-work-system",
