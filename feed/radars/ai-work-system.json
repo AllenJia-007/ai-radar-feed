@@ -2,8 +2,64 @@
   "schemaVersion": 1,
   "radarKey": "ai-work-system",
   "radarTitle": "AI 工作系统",
-  "updatedAt": "2026-12-17T00:19:45.638Z",
+  "updatedAt": "2026-12-28T00:18:16Z",
   "reports": [
+    {
+      "id": "ai-work-system:2026-12-28",
+      "radarKey": "ai-work-system",
+      "radarTitle": "AI 工作系统",
+      "reportDate": "2026-12-28",
+      "headline": "Claude让团队复用已认证的查询，Perplexity让编码任务在指定机器上执行",
+      "conclusion": "",
+      "briefVersion": 2,
+      "currentStatus": null,
+      "items": [
+        {
+          "title": "Claude让团队用已认证的查询搭建和共享看板",
+          "what": "12月17日，Anthropic将 Claude Data 的查询认证和实时共享移出测试版。数据团队可以审核并认证一个查询，业务团队再把「按同一口径搭建新看板」交给 Claude；复用该查询的图表会标明认证，读者可查看计算逻辑和最近刷新时间。实时共享另有一层授权：默认用查看者自己的数据连接；共享者逐项批准后，组织内同事可以用共享者的权限运行获准查询，而不必各自接入数据仓库。平台管理员管理连接、认证资格和共享开关，数据团队负责口径，业务团队负责看板用途和受众。",
+          "why_it_matters": "过去，分享一张由 AI 生成的看板不等于同事能按同一口径重算。现在，查询逻辑可以跨看板复用和核对，而数据访问可单独授权；口径复用不必和源系统账号发放绑在一起。",
+          "evidence": "查询认证和实时共享已在 Team、Enterprise 普遍可用，须接入数据连接器；Team 默认开启两项。多数 Enterprise 组织的查询认证计划于 2027 年1月6日默认开启，实时共享仍默认关闭（测试期已开启的组织保留设置）。认证不是数据授权或结果审计；实时共享的组织内读者可改查询参数，并看到查询返回但不一定显示在图表里的数据。",
+          "supporting_details": "",
+          "impact": ""
+        },
+        {
+          "title": "Perplexity让编码任务在指定机器上执行，工程师可换设备继续审阅",
+          "what": "12月17日，Perplexity 发布面向工程师的编码助手。工程师可在 Mac 应用或命令行发起修复测试、代码审阅或准备合并请求，把需要访问私网测试库的集成测试交给已连接的开发服务器；会话留在云端，文件修改、命令和测试则在选定机器执行，工程师离开电脑后可用手机继续跟进。平台提供会话、设备连接和跨端审阅，工程团队决定机器、测试标准与上线条件；在自用的 CobbleDB 项目中，厂商称智能体参与审阅、构建和发布核验，工程师保留架构与上线决定。",
+          "why_it_matters": "团队可以把执行交给有正确网络、工具链或硬件的机器，同时把跟进和审阅留在统一会话里。能接续的是任务上下文，而不是把源代码、进程和工作目录自动搬到下一台设备。",
+          "evidence": "Pro、Max 可通过 Mac 应用或 macOS、Linux 命令行发起，Enterprise 分批开放。关闭发起设备后，任务只有在云端或仍在线的执行设备上才能继续；换设备不复制文件或运行中的进程。CobbleDB 是厂商自报的内部生产实践，不证明其他组织能复制同样的规模或效果。",
+          "supporting_details": "",
+          "impact": ""
+        }
+      ],
+      "recommendations": [],
+      "sources": [
+        {
+          "name": "Anthropic｜Claude Data 查询认证与实时共享公告",
+          "date": "2026-12-17",
+          "url": "https://claude.com/changelog/claude-data-certified-queries-live-sharing-ga",
+          "evidence_strength": "强"
+        },
+        {
+          "name": "Anthropic 帮助中心｜Claude Data 权限与使用说明（12月28日核对）",
+          "date": "2026-12-28",
+          "url": "https://support.claude.com/en/articles/17454700-get-started-with-claude-data",
+          "evidence_strength": "强"
+        },
+        {
+          "name": "Perplexity｜Perplexity for Engineering 发布公告",
+          "date": "2026-12-17",
+          "url": "https://www.perplexity.ai/en-GB/hub/blog/introducing-perplexity-for-engineering",
+          "evidence_strength": "强"
+        },
+        {
+          "name": "Perplexity 帮助中心｜运行环境与可用范围",
+          "date": "2026-12-18",
+          "url": "https://www.perplexity.ai/help-center/en/articles/2026121702-what-is-perplexity-for-engineering",
+          "evidence_strength": "强"
+        }
+      ],
+      "updatedAt": "2026-12-28T00:18:16Z"
+    },
     {
       "id": "ai-work-system:2026-12-17",
       "radarKey": "ai-work-system",
